@@ -1,50 +1,1481 @@
 {
-  "updated": "2026-12-15T22:30:05.990922+00:00",
+  "updated": "2026-12-16T09:59:41.851268+00:00",
   "items": [
+    {
+      "id": "https://www.youtube.com/watch?v=6_yX9rwyno0",
+      "title": "【交差点で車衝突】歩行者巻き込み男性死亡  重傷者も  埼玉･川口市",
+      "link": "https://www.youtube.com/watch?v=6_yX9rwyno0",
+      "pubDate": "2026-12-16T09:56:40+00:00",
+      "image": "https://i3.ytimg.com/vi/6_yX9rwyno0/hqdefault.jpg",
+      "source": "日テレNEWS",
+      "sid": "s3"
+    },
+    {
+      "id": "http://www.asahi.com/articles/ASVDJ34RQVDJULFA026M.html?ref=rss",
+      "title": "エーザイ、39年ぶりトップ交代　CEOに内藤景介氏、創業家4代目",
+      "link": "http://www.asahi.com/articles/ASVDJ34RQVDJULFA026M.html?ref=rss",
+      "pubDate": "2026-12-16T09:53:34+00:00",
+      "image": "",
+      "source": "朝日新聞",
+      "sid": "s2"
+    },
+    {
+      "id": "https://mainichi.jp/articles/20261216/k00/00m/030/223000c",
+      "title": "ICC、制裁下の決済手段確保へ　ユーロ圏中銀に口座開設も提案",
+      "link": "https://mainichi.jp/articles/20261216/k00/00m/030/223000c",
+      "pubDate": "2026-12-16T09:53:05+00:00",
+      "image": "",
+      "source": "毎日新聞",
+      "sid": "s7"
+    },
+    {
+      "id": "https://news.web.nhk/newsweb/na/nd-20261216de92657",
+      "title": "エヌビディア フアンCEOさらに多くの女性と関係の報道",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261216de92657",
+      "pubDate": "2026-12-16T09:52:20+00:00",
+      "image": "",
+      "source": "NHK ニュース",
+      "sid": "s1"
+    },
+    {
+      "id": "https://www.youtube.com/watch?v=TJe3PLmOqjQ",
+      "title": "【解説】来年度の税制改正大綱議論が大詰め  家事支援サービスなど“減税”･新築マンション“投機目的”への課税強化…生活に変化は？",
+      "link": "https://www.youtube.com/watch?v=TJe3PLmOqjQ",
+      "pubDate": "2026-12-16T09:51:57+00:00",
+      "image": "https://i1.ytimg.com/vi/TJe3PLmOqjQ/hqdefault.jpg",
+      "source": "日テレNEWS",
+      "sid": "s3"
+    },
+    {
+      "id": "https://www.youtube.com/watch?v=HiJH5mit9zs",
+      "title": "【“私的訓練”陸自隊員死亡】小泉防衛相への詳細報告は報道後に  “空白の2か月半”報告体制に「課題」も──ニュースまとめ （日テレNEWS LIVE）",
+      "link": "https://www.youtube.com/watch?v=HiJH5mit9zs",
+      "pubDate": "2026-12-16T09:50:50+00:00",
+      "image": "https://i1.ytimg.com/vi/HiJH5mit9zs/hqdefault.jpg",
+      "source": "日テレNEWS",
+      "sid": "s3"
+    },
+    {
+      "id": "https://news.web.nhk/newsweb/na/nd-20261216de92193",
+      "title": "G20首脳会議が閉幕 各国の姿勢の違いが改めて浮き彫りに",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261216de92193",
+      "pubDate": "2026-12-16T09:49:04+00:00",
+      "image": "",
+      "source": "NHK ニュース",
+      "sid": "s1"
+    },
+    {
+      "id": "https://www.youtube.com/watch?v=iT8p-wz3Tng",
+      "title": "【気象庁長官】新たな防災気象情報｢及第点」今年5月から運用開始  約半数が｢対応しやすく｣課題も",
+      "link": "https://www.youtube.com/watch?v=iT8p-wz3Tng",
+      "pubDate": "2026-12-16T09:48:05+00:00",
+      "image": "https://i2.ytimg.com/vi/iT8p-wz3Tng/hqdefault.jpg",
+      "source": "日テレNEWS",
+      "sid": "s3"
+    },
+    {
+      "id": "https://news.web.nhk/newsweb/na/nd-20261216de92240",
+      "title": "米中首脳会談 ことし4回目 異例の頻度 議論に進展は？",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261216de92240",
+      "pubDate": "2026-12-16T09:46:46+00:00",
+      "image": "",
+      "source": "NHK ニュース",
+      "sid": "s1"
+    },
+    {
+      "id": "https://www.youtube.com/watch?v=-7KarYEmh9U",
+      "title": "私たちエンジニアがNIKKEIで働く理由",
+      "link": "https://www.youtube.com/watch?v=-7KarYEmh9U",
+      "pubDate": "2026-12-16T09:46:00+00:00",
+      "image": "https://i2.ytimg.com/vi/-7KarYEmh9U/hqdefault.jpg",
+      "source": "日本経済新聞",
+      "sid": "s10"
+    },
+    {
+      "id": "https://news.web.nhk/newsweb/na/nd-20261216de92652",
+      "title": "安保3文書 自民と維新が協議 週内の閣議決定視野に詰めの調整",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261216de92652",
+      "pubDate": "2026-12-16T09:45:42+00:00",
+      "image": "",
+      "source": "NHK ニュース",
+      "sid": "s1"
+    },
+    {
+      "id": "http://www.asahi.com/articles/ASVDJ31X5VDJUTIL004M.html?ref=rss",
+      "title": "高円宮記念日韓交流基金の顕彰式典 、名誉総裁の久子さまがねぎらい",
+      "link": "http://www.asahi.com/articles/ASVDJ31X5VDJUTIL004M.html?ref=rss",
+      "pubDate": "2026-12-16T09:45:00+00:00",
+      "image": "",
+      "source": "朝日新聞",
+      "sid": "s2"
+    },
+    {
+      "id": "https://mainichi.jp/articles/20261216/k00/00m/310/184000c",
+      "title": "福岡市、麻生コンクリ排除も　市発注の工事13件に不適合生コン",
+      "link": "https://mainichi.jp/articles/20261216/k00/00m/310/184000c",
+      "pubDate": "2026-12-16T09:44:38+00:00",
+      "image": "",
+      "source": "毎日新聞",
+      "sid": "s7"
+    },
+    {
+      "id": "https://news.web.nhk/newsweb/na/nd-20261216de92389",
+      "title": "ニデック 今年度の半期報告書提出も“お墨付き”得られず",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261216de92389",
+      "pubDate": "2026-12-16T09:44:28+00:00",
+      "image": "",
+      "source": "NHK ニュース",
+      "sid": "s1"
+    },
+    {
+      "id": "https://www.youtube.com/watch?v=VCG19y7pWhw",
+      "title": "アメリカで“受け子”逮捕の瞬間「警察官装う詐欺電話」も多発【スーパーJチャンネル】(2026年12月16日)",
+      "link": "https://www.youtube.com/watch?v=VCG19y7pWhw",
+      "pubDate": "2026-12-16T09:44:15+00:00",
+      "image": "https://i3.ytimg.com/vi/VCG19y7pWhw/hqdefault.jpg",
+      "source": "テレ朝NEWS",
+      "sid": "s4"
+    },
+    {
+      "id": "https://www.youtube.com/watch?v=_IwG2OAHvg0",
+      "title": "マッサージに“前泊ゴルフ”も 福岡県議会「海外視察」で問題噴出【スーパーJチャンネル】(2026年12月16日)",
+      "link": "https://www.youtube.com/watch?v=_IwG2OAHvg0",
+      "pubDate": "2026-12-16T09:43:07+00:00",
+      "image": "https://i4.ytimg.com/vi/_IwG2OAHvg0/hqdefault.jpg",
+      "source": "テレ朝NEWS",
+      "sid": "s4"
+    },
+    {
+      "id": "https://www.youtube.com/watch?v=qFzBec3-O5A",
+      "title": "報道後も「格闘技イベントと説明を」　陸自内の一部で共有　内部文書で明らかに　「私的訓練」で自衛官死亡（2026年12月16日）",
+      "link": "https://www.youtube.com/watch?v=qFzBec3-O5A",
+      "pubDate": "2026-12-16T09:43:01+00:00",
+      "image": "https://i2.ytimg.com/vi/qFzBec3-O5A/hqdefault.jpg",
+      "source": "FNNプライムオンライン",
+      "sid": "s6"
+    },
+    {
+      "id": "https://www.youtube.com/watch?v=IZeL7kQvqDw",
+      "title": "【おでかけ天気】夜空彩る大迫力の噴水レーザーショー  イルミネーション中継  静岡・御殿場高原 時之栖",
+      "link": "https://www.youtube.com/watch?v=IZeL7kQvqDw",
+      "pubDate": "2026-12-16T09:42:43+00:00",
+      "image": "https://i2.ytimg.com/vi/IZeL7kQvqDw/hqdefault.jpg",
+      "source": "日テレNEWS",
+      "sid": "s3"
+    },
+    {
+      "id": "http://www.asahi.com/articles/ASVDJ31DXVDJULFA00XM.html?ref=rss",
+      "title": "ガソリン暫定税率廃止の恒久財源8千億円　2年連続で捻出先送りへ",
+      "link": "http://www.asahi.com/articles/ASVDJ31DXVDJULFA00XM.html?ref=rss",
+      "pubDate": "2026-12-16T09:41:03+00:00",
+      "image": "",
+      "source": "朝日新聞",
+      "sid": "s2"
+    },
+    {
+      "id": "https://www.youtube.com/watch?v=5misBHR4HBQ",
+      "title": "【福岡県議会】韓国視察で福岡県議4人のマッサージ代に公費支出  問題相次ぐ海外視察",
+      "link": "https://www.youtube.com/watch?v=5misBHR4HBQ",
+      "pubDate": "2026-12-16T09:41:00+00:00",
+      "image": "https://i2.ytimg.com/vi/5misBHR4HBQ/hqdefault.jpg",
+      "source": "日テレNEWS",
+      "sid": "s3"
+    },
+    {
+      "id": "https://news.web.nhk/newsweb/na/nd-20261216de92650",
+      "title": "香港で日本語能力試験 46人不正行為などで資格取り消し",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261216de92650",
+      "pubDate": "2026-12-16T09:39:00+00:00",
+      "image": "",
+      "source": "NHK ニュース",
+      "sid": "s1"
+    },
+    {
+      "id": "https://www.youtube.com/watch?v=V3Dg85vk1M0",
+      "title": "「数千万円奪われた」男性けが 日本円とアメリカドルを交換中に【スーパーJチャンネル】(2026年12月16日)",
+      "link": "https://www.youtube.com/watch?v=V3Dg85vk1M0",
+      "pubDate": "2026-12-16T09:38:47+00:00",
+      "image": "https://i3.ytimg.com/vi/V3Dg85vk1M0/hqdefault.jpg",
+      "source": "テレ朝NEWS",
+      "sid": "s4"
+    },
+    {
+      "id": "https://www.youtube.com/watch?v=0cwRIofzPVQ",
+      "title": "【“私的訓練”陸自隊員死亡】小泉防衛相への詳細報告は報道後に  “空白の2か月半”報告体制に「課題」も──ニュースまとめ （日テレNEWS LIVE）",
+      "link": "https://www.youtube.com/watch?v=0cwRIofzPVQ",
+      "pubDate": "2026-12-16T09:37:55+00:00",
+      "image": "https://i1.ytimg.com/vi/0cwRIofzPVQ/hqdefault.jpg",
+      "source": "日テレNEWS",
+      "sid": "s3"
+    },
+    {
+      "id": "https://www.youtube.com/watch?v=XSuJMZIGRVk",
+      "title": "立憲の羽田参院議員ら“小沢グループ”議員5人が離党届提出　小沢一郎前衆院議員が年内にも新党設立で調整｜TBS NEWS DIG",
+      "link": "https://www.youtube.com/watch?v=XSuJMZIGRVk",
+      "pubDate": "2026-12-16T09:37:12+00:00",
+      "image": "https://i1.ytimg.com/vi/XSuJMZIGRVk/hqdefault.jpg",
+      "source": "TBS NEWS DIG",
+      "sid": "s5"
+    },
+    {
+      "id": "https://www.youtube.com/watch?v=WH8PYmgwCZ8",
+      "title": "「断固反対です」小池都知事が税収格差の是正に猛反発　5000億円を追加で地方へ　政府・与党が再配分拡大を検討（2026年12月16日）",
+      "link": "https://www.youtube.com/watch?v=WH8PYmgwCZ8",
+      "pubDate": "2026-12-16T09:35:44+00:00",
+      "image": "https://i4.ytimg.com/vi/WH8PYmgwCZ8/hqdefault.jpg",
+      "source": "FNNプライムオンライン",
+      "sid": "s6"
+    },
+    {
+      "id": "https://news.web.nhk/newsweb/na/nd-20261216de92647",
+      "title": "医薬品オンライン販売 店側で薬の種類表示可能か検討へ 厚労省",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261216de92647",
+      "pubDate": "2026-12-16T09:35:33+00:00",
+      "image": "",
+      "source": "NHK ニュース",
+      "sid": "s1"
+    },
+    {
+      "id": "https://www.youtube.com/watch?v=WZ18kDdm-Ww",
+      "title": "トランプ大統領「私たちがボス」G20で習主席と肩並べ“G2”演出　ロシア・プーチン大統領の参加に欧州首脳は直接批判、溝広がる｜TBS NEWS DIG",
+      "link": "https://www.youtube.com/watch?v=WZ18kDdm-Ww",
+      "pubDate": "2026-12-16T09:35:13+00:00",
+      "image": "https://i4.ytimg.com/vi/WZ18kDdm-Ww/hqdefault.jpg",
+      "source": "TBS NEWS DIG",
+      "sid": "s5"
+    },
+    {
+      "id": "https://mainichi.jp/articles/20261216/k00/00m/040/222000c",
+      "title": "千葉・柏の夫婦殺害、検察側が判決不服で控訴　千葉地裁で無期懲役",
+      "link": "https://mainichi.jp/articles/20261216/k00/00m/040/222000c",
+      "pubDate": "2026-12-16T09:34:36+00:00",
+      "image": "",
+      "source": "毎日新聞",
+      "sid": "s7"
+    },
+    {
+      "id": "http://www.asahi.com/articles/ASVDJ24T8VDJPLFA00BM.html?ref=rss",
+      "title": "ニデック、4度目の監査法人「お墨付き」見送り　半期報告書を提出も",
+      "link": "http://www.asahi.com/articles/ASVDJ24T8VDJPLFA00BM.html?ref=rss",
+      "pubDate": "2026-12-16T09:33:50+00:00",
+      "image": "",
+      "source": "朝日新聞",
+      "sid": "s2"
+    },
+    {
+      "id": "https://www.youtube.com/watch?v=HyvbOaeI-nM",
+      "title": "保育士の「荒川格差」で人材流出も…東京と埼玉で待遇差は一目瞭然　法人事業税の地方への「再配分」引き上げで調整へ　小池都知事は“うんざり”｜TBS NEWS DIG",
+      "link": "https://www.youtube.com/watch?v=HyvbOaeI-nM",
+      "pubDate": "2026-12-16T09:32:15+00:00",
+      "image": "https://i1.ytimg.com/vi/HyvbOaeI-nM/hqdefault.jpg",
+      "source": "TBS NEWS DIG",
+      "sid": "s5"
+    },
+    {
+      "id": "https://news.web.nhk/newsweb/na/nd-20261216de92633",
+      "title": "円相場 小幅に値下がり 米が来年以降も利上げ続けるとの見方で",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261216de92633",
+      "pubDate": "2026-12-16T09:31:00+00:00",
+      "image": "",
+      "source": "NHK ニュース",
+      "sid": "s1"
+    },
+    {
+      "id": "https://www.youtube.com/watch?v=IqJAgjMcJio",
+      "title": "【小さな駄菓子屋さん】｢遊びにおいで｣ママで看護師の秋穂さんが作る\"子どもたちの居場所\"　宮崎　NNNセレクション",
+      "link": "https://www.youtube.com/watch?v=IqJAgjMcJio",
+      "pubDate": "2026-12-16T09:30:35+00:00",
+      "image": "https://i2.ytimg.com/vi/IqJAgjMcJio/hqdefault.jpg",
+      "source": "日テレNEWS",
+      "sid": "s3"
+    },
+    {
+      "id": "https://news.web.nhk/newsweb/na/nd-20261216de92599",
+      "title": "エンジェルス菊池 自主トレ公開「今まで以上の成績を」",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261216de92599",
+      "pubDate": "2026-12-16T09:30:25+00:00",
+      "image": "",
+      "source": "NHK ニュース",
+      "sid": "s1"
+    },
+    {
+      "id": "https://www.youtube.com/shorts/D-SLT6_o-as",
+      "title": "韓国で進む子どもの“脱スマホ依存” 学校に近づくと通信遮断されるアプリも 「月に20万円超課金」「休日に10時間使用」でSNS規制に手探り｜TBS NEWS DIG #shorts",
+      "link": "https://www.youtube.com/shorts/D-SLT6_o-as",
+      "pubDate": "2026-12-16T09:30:01+00:00",
+      "image": "https://i1.ytimg.com/vi/D-SLT6_o-as/hqdefault.jpg",
+      "source": "TBS NEWS DIG",
+      "sid": "s5"
+    },
+    {
+      "id": "http://www.asahi.com/articles/ASVDJ2GMMVDJUJHB004M.html?ref=rss",
+      "title": "「いばらき女将カード」再び　21人の魅力を発信へ、ラップも新登場",
+      "link": "http://www.asahi.com/articles/ASVDJ2GMMVDJUJHB004M.html?ref=rss",
+      "pubDate": "2026-12-16T09:30:00+00:00",
+      "image": "",
+      "source": "朝日新聞",
+      "sid": "s2"
+    },
+    {
+      "id": "http://www.asahi.com/articles/ASVDJ2TMYVDJPIHB00KM.html?ref=rss",
+      "title": "維新兵庫県議団、政活費192万円を県に返還へ「門県議が過大受給」",
+      "link": "http://www.asahi.com/articles/ASVDJ2TMYVDJPIHB00KM.html?ref=rss",
+      "pubDate": "2026-12-16T09:30:00+00:00",
+      "image": "",
+      "source": "朝日新聞",
+      "sid": "s2"
+    },
+    {
+      "id": "https://www.youtube.com/watch?v=00qR9newA3Q",
+      "title": "「私的な訓練」死亡の隊員に“数百万円要求”小泉大臣への報告は？【スーパーJチャンネル】(2026年12月16日)",
+      "link": "https://www.youtube.com/watch?v=00qR9newA3Q",
+      "pubDate": "2026-12-16T09:29:53+00:00",
+      "image": "https://i1.ytimg.com/vi/00qR9newA3Q/hqdefault.jpg",
+      "source": "テレ朝NEWS",
+      "sid": "s4"
+    },
+    {
+      "id": "https://www.youtube.com/watch?v=kig9yu5mst4",
+      "title": "ガソリン価格　1.7円値上がり　全国平均173.5円　補助金は徐々に縮小(2026年12月16日)",
+      "link": "https://www.youtube.com/watch?v=kig9yu5mst4",
+      "pubDate": "2026-12-16T09:29:35+00:00",
+      "image": "https://i4.ytimg.com/vi/kig9yu5mst4/hqdefault.jpg",
+      "source": "テレ朝NEWS",
+      "sid": "s4"
+    },
+    {
+      "id": "http://www.asahi.com/articles/ASVDJ32G8VDJPUZB006M.html?ref=rss",
+      "title": "富山交番襲撃事件、被告が名古屋高裁金沢支部に控訴　地裁で死刑判決",
+      "link": "http://www.asahi.com/articles/ASVDJ32G8VDJPUZB006M.html?ref=rss",
+      "pubDate": "2026-12-16T09:28:08+00:00",
+      "image": "",
+      "source": "朝日新聞",
+      "sid": "s2"
+    },
+    {
+      "id": "https://news.web.nhk/newsweb/na/nd-20261216de92609",
+      "title": "韓国軍「北朝鮮が黄海に飛しょう体を発射」",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261216de92609",
+      "pubDate": "2026-12-16T09:27:00+00:00",
+      "image": "",
+      "source": "NHK ニュース",
+      "sid": "s1"
+    },
+    {
+      "id": "https://www.youtube.com/watch?v=jWETxYbK430",
+      "title": "今年4回目の米中トップ会談　習氏に“笑顔”高市総理との差【スーパーJチャンネル】(2026年12月16日)",
+      "link": "https://www.youtube.com/watch?v=jWETxYbK430",
+      "pubDate": "2026-12-16T09:26:38+00:00",
+      "image": "https://i3.ytimg.com/vi/jWETxYbK430/hqdefault.jpg",
+      "source": "テレ朝NEWS",
+      "sid": "s4"
+    },
+    {
+      "id": "https://news.web.nhk/newsweb/na/nd-20261216de92395",
+      "title": "「タイムズカー」個人情報流出 パーク24 特別損失55億円を計上",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261216de92395",
+      "pubDate": "2026-12-16T09:26:00+00:00",
+      "image": "",
+      "source": "NHK ニュース",
+      "sid": "s1"
+    },
+    {
+      "id": "https://www.youtube.com/watch?v=GAP6mbQAed0",
+      "title": "習近平国家主席と“1分半”の対話　高市総理、今年最後の外遊は　トランプ大統領とは35分間の会談でロシア拘束の北海道新聞記者の解放へ協力要請｜TBS NEWS DIG",
+      "link": "https://www.youtube.com/watch?v=GAP6mbQAed0",
+      "pubDate": "2026-12-16T09:25:32+00:00",
+      "image": "https://i4.ytimg.com/vi/GAP6mbQAed0/hqdefault.jpg",
+      "source": "TBS NEWS DIG",
+      "sid": "s5"
+    },
+    {
+      "id": "https://mainichi.jp/articles/20261216/k00/00m/050/210000c",
+      "title": "センバツ21世紀枠、九州候補のコザ高を表彰　秋の沖縄大会初V",
+      "link": "https://mainichi.jp/articles/20261216/k00/00m/050/210000c",
+      "pubDate": "2026-12-16T09:24:54+00:00",
+      "image": "",
+      "source": "毎日新聞",
+      "sid": "s7"
+    },
+    {
+      "id": "https://www.youtube.com/watch?v=KgvqTK0H5UM",
+      "title": "ヤギ小屋で“手りゅう弾”発見　前日夜はなく…誰かが放置か【スーパーJチャンネル】(2026年12月16日)",
+      "link": "https://www.youtube.com/watch?v=KgvqTK0H5UM",
+      "pubDate": "2026-12-16T09:24:51+00:00",
+      "image": "https://i4.ytimg.com/vi/KgvqTK0H5UM/hqdefault.jpg",
+      "source": "テレ朝NEWS",
+      "sid": "s4"
+    },
+    {
+      "id": "https://www.youtube.com/watch?v=5mf_3Pmken8",
+      "title": "路面電車を“100m延伸”“80年ぶり”伸ばしたワケは【スーパーJチャンネル】(2026年12月16日)",
+      "link": "https://www.youtube.com/watch?v=5mf_3Pmken8",
+      "pubDate": "2026-12-16T09:24:36+00:00",
+      "image": "https://i2.ytimg.com/vi/5mf_3Pmken8/hqdefault.jpg",
+      "source": "テレ朝NEWS",
+      "sid": "s4"
+    },
+    {
+      "id": "https://news.web.nhk/newsweb/na/nd-20261216de92583",
+      "title": "ロッテにFA移籍 坂倉「サブロー監督を胴上げできるように」",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261216de92583",
+      "pubDate": "2026-12-16T09:24:27+00:00",
+      "image": "",
+      "source": "NHK ニュース",
+      "sid": "s1"
+    },
+    {
+      "id": "https://www.youtube.com/watch?v=3nUnp2_zlX4",
+      "title": "授業で“踏み絵”新潟でも　ニュース見て「同様の指導した」【スーパーJチャンネル】(2026年12月16日)",
+      "link": "https://www.youtube.com/watch?v=3nUnp2_zlX4",
+      "pubDate": "2026-12-16T09:24:26+00:00",
+      "image": "https://i4.ytimg.com/vi/3nUnp2_zlX4/hqdefault.jpg",
+      "source": "テレ朝NEWS",
+      "sid": "s4"
+    },
+    {
+      "id": "https://www.youtube.com/watch?v=p2MoqGtifWM",
+      "title": "馬が道路を疾走 どこから？「心の中で“2、3度見”した」　【スーパーJチャンネル】(2026年12月16日)",
+      "link": "https://www.youtube.com/watch?v=p2MoqGtifWM",
+      "pubDate": "2026-12-16T09:24:24+00:00",
+      "image": "https://i1.ytimg.com/vi/p2MoqGtifWM/hqdefault.jpg",
+      "source": "テレ朝NEWS",
+      "sid": "s4"
+    },
+    {
+      "id": "https://www.youtube.com/watch?v=97YqGW6UnbM",
+      "title": "公衆電話から110番 駆け付けると逃げるワケ【スーパーJチャンネル】(2026年12月16日)",
+      "link": "https://www.youtube.com/watch?v=97YqGW6UnbM",
+      "pubDate": "2026-12-16T09:24:08+00:00",
+      "image": "https://i2.ytimg.com/vi/97YqGW6UnbM/hqdefault.jpg",
+      "source": "テレ朝NEWS",
+      "sid": "s4"
+    },
+    {
+      "id": "https://www.youtube.com/watch?v=_Ar3Q_DWEBs",
+      "title": "交差点で車同士の衝突事故 歩行者が巻き込まれ死亡【スーパーJチャンネル】(2026年12月16日)",
+      "link": "https://www.youtube.com/watch?v=_Ar3Q_DWEBs",
+      "pubDate": "2026-12-16T09:22:12+00:00",
+      "image": "https://i4.ytimg.com/vi/_Ar3Q_DWEBs/hqdefault.jpg",
+      "source": "テレ朝NEWS",
+      "sid": "s4"
+    },
+    {
+      "id": "https://mainichi.jp/articles/20261216/k00/00m/020/187000c",
+      "title": "ポッドキャスト:消費税減税関連法成立　結局生活はどうなるの？",
+      "link": "https://mainichi.jp/articles/20261216/k00/00m/020/187000c",
+      "pubDate": "2026-12-16T09:20:01+00:00",
+      "image": "",
+      "source": "毎日新聞",
+      "sid": "s7"
+    },
+    {
+      "id": "https://news.web.nhk/newsweb/na/nd-20261216de92601",
+      "title": "トレンドマイクロで個人情報が漏えい ぜい弱性悪用の攻撃",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261216de92601",
+      "pubDate": "2026-12-16T09:19:47+00:00",
+      "image": "",
+      "source": "NHK ニュース",
+      "sid": "s1"
+    },
+    {
+      "id": "https://mainichi.jp/articles/20261216/k00/00m/100/207000c",
+      "title": "介護報酬に「物価対応加算」新設へ　来年度改定で　厚労省が案提示",
+      "link": "https://mainichi.jp/articles/20261216/k00/00m/100/207000c",
+      "pubDate": "2026-12-16T09:19:28+00:00",
+      "image": "",
+      "source": "毎日新聞",
+      "sid": "s7"
+    },
+    {
+      "id": "https://www.youtube.com/watch?v=dz5UjRduM30",
+      "title": "東京・赤坂でスポーツカーが炎上【スーパーJチャンネル】(2026年12月16日)",
+      "link": "https://www.youtube.com/watch?v=dz5UjRduM30",
+      "pubDate": "2026-12-16T09:18:06+00:00",
+      "image": "https://i1.ytimg.com/vi/dz5UjRduM30/hqdefault.jpg",
+      "source": "テレ朝NEWS",
+      "sid": "s4"
+    },
+    {
+      "id": "https://www.youtube.com/watch?v=2q2MhamuKpc",
+      "title": "【訪日外国人数】11月として過去最多  東南アジアの祝日影響も",
+      "link": "https://www.youtube.com/watch?v=2q2MhamuKpc",
+      "pubDate": "2026-12-16T09:16:43+00:00",
+      "image": "https://i3.ytimg.com/vi/2q2MhamuKpc/hqdefault.jpg",
+      "source": "日テレNEWS",
+      "sid": "s3"
+    },
+    {
+      "id": "https://www.youtube.com/watch?v=Dpjt6Ybh0Es",
+      "title": "台風25号による千葉県の停電が全面解消 「こんな苦しい生活初めて」富津市の一部では3か月近く停電続く　一方、今も避難所生活を強いられる人も｜TBS NEWS DIG",
+      "link": "https://www.youtube.com/watch?v=Dpjt6Ybh0Es",
+      "pubDate": "2026-12-16T09:14:53+00:00",
+      "image": "https://i1.ytimg.com/vi/Dpjt6Ybh0Es/hqdefault.jpg",
+      "source": "TBS NEWS DIG",
+      "sid": "s5"
+    },
+    {
+      "id": "https://www.youtube.com/watch?v=uhJ8lGPsmuE",
+      "title": "来月の電気・ガス料金値下がり　東電780円、東ガス224円安（2026年12月16日）",
+      "link": "https://www.youtube.com/watch?v=uhJ8lGPsmuE",
+      "pubDate": "2026-12-16T09:14:47+00:00",
+      "image": "https://i2.ytimg.com/vi/uhJ8lGPsmuE/hqdefault.jpg",
+      "source": "FNNプライムオンライン",
+      "sid": "s6"
+    },
+    {
+      "id": "https://www.youtube.com/watch?v=i1jjLNofzPY",
+      "title": "年内最後の「最強開運日」　宝くじ売り場に人、人、人（2026年12月16日）",
+      "link": "https://www.youtube.com/watch?v=i1jjLNofzPY",
+      "pubDate": "2026-12-16T09:13:12+00:00",
+      "image": "https://i2.ytimg.com/vi/i1jjLNofzPY/hqdefault.jpg",
+      "source": "FNNプライムオンライン",
+      "sid": "s6"
+    },
+    {
+      "id": "https://mainichi.jp/articles/20261216/k00/00m/040/172000c",
+      "title": "杜の都を彩る「SENDAI光のページェント」　27日まで",
+      "link": "https://mainichi.jp/articles/20261216/k00/00m/040/172000c",
+      "pubDate": "2026-12-16T09:12:53+00:00",
+      "image": "",
+      "source": "毎日新聞",
+      "sid": "s7"
+    },
+    {
+      "id": "https://www.youtube.com/watch?v=oYVMXtlJspQ",
+      "title": "【イッキ見】最新ニュース 12月16日昼〈FNNプライムオンライン〉",
+      "link": "https://www.youtube.com/watch?v=oYVMXtlJspQ",
+      "pubDate": "2026-12-16T09:11:27+00:00",
+      "image": "https://i4.ytimg.com/vi/oYVMXtlJspQ/hqdefault.jpg",
+      "source": "FNNプライムオンライン",
+      "sid": "s6"
+    },
+    {
+      "id": "http://www.asahi.com/articles/ASVDJ2T37VDJUHBI010M.html?ref=rss",
+      "title": "国際秩序の破壊者、トランプ氏の力に陰り　日本「次の世界」へ構想を",
+      "link": "http://www.asahi.com/articles/ASVDJ2T37VDJUHBI010M.html?ref=rss",
+      "pubDate": "2026-12-16T09:10:00+00:00",
+      "image": "",
+      "source": "朝日新聞",
+      "sid": "s2"
+    },
+    {
+      "id": "https://news.web.nhk/newsweb/na/nd-20261216de92540",
+      "title": "11月の外国人旅行者は362万人余 韓国などが全体押し上げ",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261216de92540",
+      "pubDate": "2026-12-16T09:07:00+00:00",
+      "image": "",
+      "source": "NHK ニュース",
+      "sid": "s1"
+    },
+    {
+      "id": "http://www.asahi.com/articles/ASVDJ2TG4VDJUTIL01FM.html?ref=rss",
+      "title": "犯罪収益とわかって現金を受け取った　最高裁「共同で隠匿」と初判断",
+      "link": "http://www.asahi.com/articles/ASVDJ2TG4VDJUTIL01FM.html?ref=rss",
+      "pubDate": "2026-12-16T09:06:36+00:00",
+      "image": "",
+      "source": "朝日新聞",
+      "sid": "s2"
+    },
+    {
+      "id": "https://www.youtube.com/watch?v=LvdS3TWf-aE",
+      "title": "【夕ニュースライブ】最新ニュースと生活情報（12月16日） ──THE LATEST NEWS SUMMARY（日テレNEWS LIVE）",
+      "link": "https://www.youtube.com/watch?v=LvdS3TWf-aE",
+      "pubDate": "2026-12-16T09:05:24+00:00",
+      "image": "https://i1.ytimg.com/vi/LvdS3TWf-aE/hqdefault.jpg",
+      "source": "日テレNEWS",
+      "sid": "s3"
+    },
+    {
+      "id": "https://www.youtube.com/watch?v=IF3hO1wz7R4",
+      "title": "【G20サミット】閉幕  米が中露に“接近”  中堅国“アメリカ離れ”も ──国際ニュース（日テレNEWS LIVE）",
+      "link": "https://www.youtube.com/watch?v=IF3hO1wz7R4",
+      "pubDate": "2026-12-16T09:03:25+00:00",
+      "image": "https://i2.ytimg.com/vi/IF3hO1wz7R4/hqdefault.jpg",
+      "source": "日テレNEWS",
+      "sid": "s3"
+    },
+    {
+      "id": "https://mainichi.jp/articles/20261216/k00/00m/200/185000c",
+      "title": "13歳の藤田初段、囲碁天元戦の本戦入り　44年ぶり最年少記録",
+      "link": "https://mainichi.jp/articles/20261216/k00/00m/200/185000c",
+      "pubDate": "2026-12-16T09:02:32+00:00",
+      "image": "",
+      "source": "毎日新聞",
+      "sid": "s7"
+    },
+    {
+      "id": "https://news.web.nhk/newsweb/na/nd-20261216de92610",
+      "title": "小沢氏に近い立民参院議員5人が離党届提出 新党設立へ調整",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261216de92610",
+      "pubDate": "2026-12-16T09:01:40+00:00",
+      "image": "",
+      "source": "NHK ニュース",
+      "sid": "s1"
+    },
+    {
+      "id": "https://www.youtube.com/watch?v=1-FTMLKZHyI",
+      "title": "【三菱重工】受注業者に金型など無償で保管させる  公正取引委員会が勧告",
+      "link": "https://www.youtube.com/watch?v=1-FTMLKZHyI",
+      "pubDate": "2026-12-16T09:01:27+00:00",
+      "image": "https://i2.ytimg.com/vi/1-FTMLKZHyI/hqdefault.jpg",
+      "source": "日テレNEWS",
+      "sid": "s3"
+    },
+    {
+      "id": "https://www.youtube.com/shorts/a4Dx5_UsEM4",
+      "title": "台所にヤギ「警察に通報するからな！」　説得に応じず暴れ回る　トルコ #shorts",
+      "link": "https://www.youtube.com/shorts/a4Dx5_UsEM4",
+      "pubDate": "2026-12-16T09:00:33+00:00",
+      "image": "https://i2.ytimg.com/vi/a4Dx5_UsEM4/hqdefault.jpg",
+      "source": "FNNプライムオンライン",
+      "sid": "s6"
+    },
+    {
+      "id": "https://www.youtube.com/watch?v=HTY5VfIh_GM",
+      "title": "「にっぽんの温泉100選」下呂温泉が初の1位　食や冬の花火で魅力アピール　23年連続王者の草津から栄冠奪取（2026年12月16日）",
+      "link": "https://www.youtube.com/watch?v=HTY5VfIh_GM",
+      "pubDate": "2026-12-16T09:00:28+00:00",
+      "image": "https://i1.ytimg.com/vi/HTY5VfIh_GM/hqdefault.jpg",
+      "source": "FNNプライムオンライン",
+      "sid": "s6"
+    },
+    {
+      "id": "https://www.youtube.com/watch?v=S4rTrNXELXE",
+      "title": "「私的訓練」で男性死亡　特別防衛監察の対象は24万人　過去に数年かかったケースも　小泉大臣「私が最終的に責任負うのは当然」（2026年12月16日）",
+      "link": "https://www.youtube.com/watch?v=S4rTrNXELXE",
+      "pubDate": "2026-12-16T09:00:14+00:00",
+      "image": "https://i4.ytimg.com/vi/S4rTrNXELXE/hqdefault.jpg",
+      "source": "FNNプライムオンライン",
+      "sid": "s6"
+    },
+    {
+      "id": "http://www.asahi.com/articles/ASVDJ2RH5VDJUTFK00CM.html?ref=rss",
+      "title": "「疑惑解明が改革のセンターピン」パーティー問題、定数削減に波及か",
+      "link": "http://www.asahi.com/articles/ASVDJ2RH5VDJUTFK00CM.html?ref=rss",
+      "pubDate": "2026-12-16T09:00:00+00:00",
+      "image": "",
+      "source": "朝日新聞",
+      "sid": "s2"
+    },
+    {
+      "id": "http://www.asahi.com/articles/ASVDJ2RS5VDJPLZB00JM.html?ref=rss",
+      "title": "大久保利通の密談の茶室「有待庵」　岩倉具視の旧宅に移築完了　京都",
+      "link": "http://www.asahi.com/articles/ASVDJ2RS5VDJPLZB00JM.html?ref=rss",
+      "pubDate": "2026-12-16T09:00:00+00:00",
+      "image": "",
+      "source": "朝日新聞",
+      "sid": "s2"
+    },
+    {
+      "id": "http://www.asahi.com/articles/ASVDJ2DKKVDJULLI00DM.html?ref=rss",
+      "title": "千葉の夜空がエメラルドグリーンに！　巨大流れ星、カメラがとらえた",
+      "link": "http://www.asahi.com/articles/ASVDJ2DKKVDJULLI00DM.html?ref=rss",
+      "pubDate": "2026-12-16T09:00:00+00:00",
+      "image": "",
+      "source": "朝日新聞",
+      "sid": "s2"
+    },
+    {
+      "id": "http://www.asahi.com/articles/ASVDJ2SX9VDJUTIL009M.html?ref=rss",
+      "title": "作家の深沢潮さんが一部勝訴、WiLL側に賠償命令　新潮コラム発端",
+      "link": "http://www.asahi.com/articles/ASVDJ2SX9VDJUTIL009M.html?ref=rss",
+      "pubDate": "2026-12-16T08:58:01+00:00",
+      "image": "",
+      "source": "朝日新聞",
+      "sid": "s2"
+    },
+    {
+      "id": "https://mainichi.jp/articles/20261216/k00/00m/310/179000c",
+      "title": "セ連覇の阪神タイガース、優勝旅行でハワイへ　佐藤輝明も参加",
+      "link": "https://mainichi.jp/articles/20261216/k00/00m/310/179000c",
+      "pubDate": "2026-12-16T08:57:04+00:00",
+      "image": "",
+      "source": "毎日新聞",
+      "sid": "s7"
+    },
+    {
+      "id": "https://www.youtube.com/watch?v=xh3NZix7Ykw",
+      "title": "【鳴海唯】唐田えりかが撮影担当　39度の高熱で“カメラマン初仕事”＜芸能動画＞(2026年12月16日)",
+      "link": "https://www.youtube.com/watch?v=xh3NZix7Ykw",
+      "pubDate": "2026-12-16T08:54:31+00:00",
+      "image": "https://i1.ytimg.com/vi/xh3NZix7Ykw/hqdefault.jpg",
+      "source": "テレ朝NEWS",
+      "sid": "s4"
+    },
+    {
+      "id": "https://mainichi.jp/articles/20261216/k00/00m/030/168000c",
+      "title": "トランプ政権,習近平の中国:トランプ氏、中国側の思惑通りに？　融和姿勢もくすぶる対立の火種",
+      "link": "https://mainichi.jp/articles/20261216/k00/00m/030/168000c",
+      "pubDate": "2026-12-16T08:53:19+00:00",
+      "image": "",
+      "source": "毎日新聞",
+      "sid": "s7"
+    },
+    {
+      "id": "https://mainichi.jp/articles/20261216/k00/00m/010/181000c",
+      "title": "被爆地の野党議員、非核三原則の例外明記「被爆者の願い裏切る」",
+      "link": "https://mainichi.jp/articles/20261216/k00/00m/010/181000c",
+      "pubDate": "2026-12-16T08:50:56+00:00",
+      "image": "",
+      "source": "毎日新聞",
+      "sid": "s7"
+    },
+    {
+      "id": "http://www.asahi.com/articles/ASVDJ2RZVVDJUHBI01JM.html?ref=rss",
+      "title": "米中首脳会談、半導体を中国に「より多く輸出したい」　日本も議題に",
+      "link": "http://www.asahi.com/articles/ASVDJ2RZVVDJUHBI01JM.html?ref=rss",
+      "pubDate": "2026-12-16T08:47:06+00:00",
+      "image": "",
+      "source": "朝日新聞",
+      "sid": "s2"
+    },
+    {
+      "id": "https://mainichi.jp/articles/20261216/k00/00m/100/145000c",
+      "title": "植物のCO2感知の仕組み解明　応用へ高まる期待　名古屋大など",
+      "link": "https://mainichi.jp/articles/20261216/k00/00m/100/145000c",
+      "pubDate": "2026-12-16T08:46:22+00:00",
+      "image": "",
+      "source": "毎日新聞",
+      "sid": "s7"
+    },
+    {
+      "id": "https://www.youtube.com/watch?v=xJ9FAhpx0hc",
+      "title": "あす17日の朝は近畿～関東で広く本降りの雨に　関東は気温上がらず、東京は最高気温8℃予想　寒さ対策を｜TBS NEWS DIG",
+      "link": "https://www.youtube.com/watch?v=xJ9FAhpx0hc",
+      "pubDate": "2026-12-16T08:46:19+00:00",
+      "image": "https://i1.ytimg.com/vi/xJ9FAhpx0hc/hqdefault.jpg",
+      "source": "TBS NEWS DIG",
+      "sid": "s5"
+    },
+    {
+      "id": "https://www.youtube.com/shorts/Qkz7zkeuLiI",
+      "title": "データセンターが突如マンションに…「床が熱い」「汗だく」暮らしに異変　建設ラッシュも法整備が追い付かず“事務所”扱い【news23】｜TBS NEWS DIG #shorts",
+      "link": "https://www.youtube.com/shorts/Qkz7zkeuLiI",
+      "pubDate": "2026-12-16T08:45:21+00:00",
+      "image": "https://i2.ytimg.com/vi/Qkz7zkeuLiI/hqdefault.jpg",
+      "source": "TBS NEWS DIG",
+      "sid": "s5"
+    },
+    {
+      "id": "https://www.youtube.com/shorts/Y3JbPKeudGI",
+      "title": "“私的な訓練”で陸自隊員死亡 報道後も「格闘を伴うイベントで死亡」と説明するよう部隊内で共有｜TBS NEWS DIG #shorts",
+      "link": "https://www.youtube.com/shorts/Y3JbPKeudGI",
+      "pubDate": "2026-12-16T08:44:10+00:00",
+      "image": "https://i2.ytimg.com/vi/Y3JbPKeudGI/hqdefault.jpg",
+      "source": "TBS NEWS DIG",
+      "sid": "s5"
+    },
+    {
+      "id": "https://news.web.nhk/newsweb/na/nd-20261111de74044",
+      "title": "【随時更新】ロシア ウクライナに軍事侵攻（12月16日の動き）",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261111de74044",
+      "pubDate": "2026-12-16T08:43:53+00:00",
+      "image": "",
+      "source": "NHK ニュース",
+      "sid": "s1"
+    },
+    {
+      "id": "https://www.youtube.com/watch?v=OSLTuFjS7g8",
+      "title": "「スポーツカーが燃えている」東京・赤坂の交番前で車両炎上　けが人なし　運転手「車を押していたらいきなり火が上がった」現場は一時騒然｜TBS NEWS DIG",
+      "link": "https://www.youtube.com/watch?v=OSLTuFjS7g8",
+      "pubDate": "2026-12-16T08:43:27+00:00",
+      "image": "https://i4.ytimg.com/vi/OSLTuFjS7g8/hqdefault.jpg",
+      "source": "TBS NEWS DIG",
+      "sid": "s5"
+    },
+    {
+      "id": "https://www.youtube.com/watch?v=REwD1vSMVAk",
+      "title": "歩道に設置のアーケード倒壊　70～90代の女性3人巻き込まれ負傷　1人は骨盤骨折か　兵庫・明石市（2026年12月16日）",
+      "link": "https://www.youtube.com/watch?v=REwD1vSMVAk",
+      "pubDate": "2026-12-16T08:43:04+00:00",
+      "image": "https://i3.ytimg.com/vi/REwD1vSMVAk/hqdefault.jpg",
+      "source": "FNNプライムオンライン",
+      "sid": "s6"
+    },
+    {
+      "id": "https://www.youtube.com/watch?v=Wpfl0Er41sQ",
+      "title": "【アメリカライブ】今年4回目の米中首脳会談 「AI」が主要議題か  サミットに続き“蜜月アピール” ── 国際ニュース（日テレNEWS LIVE）",
+      "link": "https://www.youtube.com/watch?v=Wpfl0Er41sQ",
+      "pubDate": "2026-12-16T08:42:46+00:00",
+      "image": "https://i4.ytimg.com/vi/Wpfl0Er41sQ/hqdefault.jpg",
+      "source": "日テレNEWS",
+      "sid": "s3"
+    },
+    {
+      "id": "https://www.youtube.com/watch?v=pPevDl-xgy4",
+      "title": "入管施設で死亡 「同じことを繰り返さないで」 ウィシュマさん遺族が国に控訴しないよう求める申し入れ 賠償命令判決受け｜TBS NEWS DIG",
+      "link": "https://www.youtube.com/watch?v=pPevDl-xgy4",
+      "pubDate": "2026-12-16T08:41:54+00:00",
+      "image": "https://i1.ytimg.com/vi/pPevDl-xgy4/hqdefault.jpg",
+      "source": "TBS NEWS DIG",
+      "sid": "s5"
+    },
+    {
+      "id": "https://www.youtube.com/watch?v=5cQAsu_BJ00",
+      "title": "走行中の列車内で10代女性に調味料まき散らしたか　55歳の女逮捕　カレーの匂いする粉　けが人なし　福島・郡山市（2026年12月16日）",
+      "link": "https://www.youtube.com/watch?v=5cQAsu_BJ00",
+      "pubDate": "2026-12-16T08:41:48+00:00",
+      "image": "https://i2.ytimg.com/vi/5cQAsu_BJ00/hqdefault.jpg",
+      "source": "FNNプライムオンライン",
+      "sid": "s6"
+    },
+    {
+      "id": "https://mainichi.jp/articles/20261216/k00/00m/020/167000c",
+      "title": "NHKの戸別訪問営業、来春めどに「成果踏まえ存廃含め判断」",
+      "link": "https://mainichi.jp/articles/20261216/k00/00m/020/167000c",
+      "pubDate": "2026-12-16T08:39:23+00:00",
+      "image": "",
+      "source": "毎日新聞",
+      "sid": "s7"
+    },
+    {
+      "id": "https://news.web.nhk/newsweb/na/nd-20261216de92485",
+      "title": "宝HD臨時株主総会 社外取締役1人を解任 米投資ファンド提案",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261216de92485",
+      "pubDate": "2026-12-16T08:35:45+00:00",
+      "image": "",
+      "source": "NHK ニュース",
+      "sid": "s1"
+    },
+    {
+      "id": "https://www.youtube.com/watch?v=0jG3EE-pBl8",
+      "title": "刷新した防災気象情報「災害対応しやすくなった」自治体の半数どまり　大雨・氾濫の区分変更は26％　気象庁「厳しい評価」｜TBS NEWS DIG",
+      "link": "https://www.youtube.com/watch?v=0jG3EE-pBl8",
+      "pubDate": "2026-12-16T08:34:13+00:00",
+      "image": "https://i1.ytimg.com/vi/0jG3EE-pBl8/hqdefault.jpg",
+      "source": "TBS NEWS DIG",
+      "sid": "s5"
+    },
+    {
+      "id": "http://www.asahi.com/articles/ASVDJ2HCMVDJTLTB004M.html?ref=rss",
+      "title": "鹿児島・さつま町の弾薬庫「10棟可能」　防衛省が地元住民に説明",
+      "link": "http://www.asahi.com/articles/ASVDJ2HCMVDJTLTB004M.html?ref=rss",
+      "pubDate": "2026-12-16T08:30:00+00:00",
+      "image": "",
+      "source": "朝日新聞",
+      "sid": "s2"
+    },
+    {
+      "id": "https://www.youtube.com/watch?v=mwwX2T8yjdI",
+      "title": "高市総理 習近平国家主席と“台湾有事”発言後初めての対話 トランプ大統領との会談では安保3文書など説明 一連の外交日程終えあす帰国へ｜TBS NEWS DIG",
+      "link": "https://www.youtube.com/watch?v=mwwX2T8yjdI",
+      "pubDate": "2026-12-16T08:28:20+00:00",
+      "image": "https://i2.ytimg.com/vi/mwwX2T8yjdI/hqdefault.jpg",
+      "source": "TBS NEWS DIG",
+      "sid": "s5"
+    },
+    {
+      "id": "https://news.web.nhk/newsweb/na/nd-20261216de92523",
+      "title": "女性2人承諾殺人事件 2審で弁護側「刑が重すぎる」と主張",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261216de92523",
+      "pubDate": "2026-12-16T08:28:00+00:00",
+      "image": "",
+      "source": "NHK ニュース",
+      "sid": "s1"
+    },
+    {
+      "id": "https://mainichi.jp/articles/20261216/k00/00m/030/170000c",
+      "title": "駐日パレスチナ大使「イスラエル新政権への評価、早すぎる」",
+      "link": "https://mainichi.jp/articles/20261216/k00/00m/030/170000c",
+      "pubDate": "2026-12-16T08:25:58+00:00",
+      "image": "",
+      "source": "毎日新聞",
+      "sid": "s7"
+    },
+    {
+      "id": "https://www.youtube.com/shorts/StndFKEx4PI",
+      "title": "【AIエージェント暴走】サイト攻撃して他人の予約キャンセル #Shorts",
+      "link": "https://www.youtube.com/shorts/StndFKEx4PI",
+      "pubDate": "2026-12-16T08:16:30+00:00",
+      "image": "https://i4.ytimg.com/vi/StndFKEx4PI/hqdefault.jpg",
+      "source": "日本経済新聞",
+      "sid": "s10"
+    },
+    {
+      "id": "https://www.youtube.com/watch?v=U0nZWZTyXas",
+      "title": "【夜ニュースライブ】最新ニュースと生活情報（12月16日） ──THE LATEST NEWS SUMMARY（日テレNEWS LIVE）",
+      "link": "https://www.youtube.com/watch?v=U0nZWZTyXas",
+      "pubDate": "2026-12-16T08:15:41+00:00",
+      "image": "https://i2.ytimg.com/vi/U0nZWZTyXas/hqdefault.jpg",
+      "source": "日テレNEWS",
+      "sid": "s3"
+    },
+    {
+      "id": "http://www.asahi.com/articles/ASVDJ2GJBVDJULFA015M.html?ref=rss",
+      "title": "アスベスト労災認定、18%増の1346人　25年度、各地で訴訟も",
+      "link": "http://www.asahi.com/articles/ASVDJ2GJBVDJULFA015M.html?ref=rss",
+      "pubDate": "2026-12-16T08:15:00+00:00",
+      "image": "",
+      "source": "朝日新聞",
+      "sid": "s2"
+    },
+    {
+      "id": "https://www.youtube.com/watch?v=tr9QU9SdR64",
+      "title": "【“私的訓練”で25歳自衛官死亡】高市総理「厳正に対処する」小泉防衛大臣「知らないことを隠蔽するわけない」/なぜ「格闘技イベント」と報告？陸自トップの釈明【最新ニュースまとめ】",
+      "link": "https://www.youtube.com/watch?v=tr9QU9SdR64",
+      "pubDate": "2026-12-16T08:13:14+00:00",
+      "image": "https://i1.ytimg.com/vi/tr9QU9SdR64/hqdefault.jpg",
+      "source": "TBS NEWS DIG",
+      "sid": "s5"
+    },
+    {
+      "id": "https://news.web.nhk/newsweb/na/nd-20261216de92441",
+      "title": "兵庫 明石 歩道のアーケード崩れる 巻き込まれた3人けが",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261216de92441",
+      "pubDate": "2026-12-16T08:06:00+00:00",
+      "image": "",
+      "source": "NHK ニュース",
+      "sid": "s1"
+    },
+    {
+      "id": "http://www.asahi.com/articles/ASVDJ22WFVDJULFA027M.html?ref=rss",
+      "title": "韓国訪日客数、初の1千万人超え　中国の過去最高記録も塗り替え",
+      "link": "http://www.asahi.com/articles/ASVDJ22WFVDJULFA027M.html?ref=rss",
+      "pubDate": "2026-12-16T08:01:52+00:00",
+      "image": "",
+      "source": "朝日新聞",
+      "sid": "s2"
+    },
+    {
+      "id": "https://news.web.nhk/newsweb/na/nd-20261216de92467",
+      "title": "千葉県が鳥インフルエンザ対策で野生のカモにGPS装着",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261216de92467",
+      "pubDate": "2026-12-16T08:01:39+00:00",
+      "image": "",
+      "source": "NHK ニュース",
+      "sid": "s1"
+    },
+    {
+      "id": "https://mainichi.jp/articles/20261216/k00/00m/030/146000c",
+      "title": "きしむ日中関係,トランプ政権:最優先で注力した米中双方との接点づくり　高市首相の狙いは",
+      "link": "https://mainichi.jp/articles/20261216/k00/00m/030/146000c",
+      "pubDate": "2026-12-16T08:01:37+00:00",
+      "image": "",
+      "source": "毎日新聞",
+      "sid": "s7"
+    },
+    {
+      "id": "http://www.asahi.com/articles/ASVDJ1VNLVDJPTJB00CM.html?ref=rss",
+      "title": "柴田勝家が織田信長に献上か　安土城跡で越前特産の石材が出土　滋賀",
+      "link": "http://www.asahi.com/articles/ASVDJ1VNLVDJPTJB00CM.html?ref=rss",
+      "pubDate": "2026-12-16T08:00:00+00:00",
+      "image": "",
+      "source": "朝日新聞",
+      "sid": "s2"
+    },
+    {
+      "id": "https://www.youtube.com/shorts/v91KjW7U0K0",
+      "title": "「人食いトラ」脱走から9日目ついに捕獲成功　インド",
+      "link": "https://www.youtube.com/shorts/v91KjW7U0K0",
+      "pubDate": "2026-12-16T08:00:00+00:00",
+      "image": "https://i3.ytimg.com/vi/v91KjW7U0K0/hqdefault.jpg",
+      "source": "FNNプライムオンライン",
+      "sid": "s6"
+    },
+    {
+      "id": "https://mainichi.jp/articles/20261215/k00/00m/020/120000c",
+      "title": "「JR西とがっぷり四つ」　関西みらい銀社長、商圏拡大に期待感",
+      "link": "https://mainichi.jp/articles/20261215/k00/00m/020/120000c",
+      "pubDate": "2026-12-16T07:59:59+00:00",
+      "image": "",
+      "source": "毎日新聞",
+      "sid": "s7"
+    },
+    {
+      "id": "https://news.web.nhk/newsweb/na/nd-20261216de92393",
+      "title": "三菱重工 航空機部品の金型など無償保管させ勧告 公取委",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261216de92393",
+      "pubDate": "2026-12-16T07:56:05+00:00",
+      "image": "",
+      "source": "NHK ニュース",
+      "sid": "s1"
+    },
+    {
+      "id": "https://mainichi.jp/articles/20261216/k00/00m/050/151000c",
+      "title": "世界ユニバ代表に佐藤、千葉ら　「いくこう」も選出　フィギュア",
+      "link": "https://mainichi.jp/articles/20261216/k00/00m/050/151000c",
+      "pubDate": "2026-12-16T07:51:26+00:00",
+      "image": "",
+      "source": "毎日新聞",
+      "sid": "s7"
+    },
+    {
+      "id": "https://news.web.nhk/newsweb/na/nd-20261216de92261",
+      "title": "G20サミット閉幕 高市首相 帰国の途に",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261216de92261",
+      "pubDate": "2026-12-16T07:51:20+00:00",
+      "image": "",
+      "source": "NHK ニュース",
+      "sid": "s1"
+    },
+    {
+      "id": "https://news.web.nhk/newsweb/na/nd-20261216de92459",
+      "title": "競馬G1制した前川調教師 JRA女性初「ほっとした」",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261216de92459",
+      "pubDate": "2026-12-16T07:46:32+00:00",
+      "image": "",
+      "source": "NHK ニュース",
+      "sid": "s1"
+    },
+    {
+      "id": "https://news.web.nhk/newsweb/na/nd-20261216de92481",
+      "title": "自民 税制改正詰めの議論 法人事業税の地方再分配で意見交わす",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261216de92481",
+      "pubDate": "2026-12-16T07:33:00+00:00",
+      "image": "",
+      "source": "NHK ニュース",
+      "sid": "s1"
+    },
+    {
+      "id": "http://www.asahi.com/articles/ASVDJ2G28VDJPTIL010M.html?ref=rss",
+      "title": "「アーケードが落下して人が下敷き」高齢女性3人けが　兵庫・明石",
+      "link": "http://www.asahi.com/articles/ASVDJ2G28VDJPTIL010M.html?ref=rss",
+      "pubDate": "2026-12-16T07:31:56+00:00",
+      "image": "",
+      "source": "朝日新聞",
+      "sid": "s2"
+    },
+    {
+      "id": "http://www.asahi.com/articles/ASVDG7JXQVDGUHBI00ZM.html?ref=rss",
+      "title": "中朝首脳会談、なぜ今だった？　習近平氏と金正恩氏、それぞれの計算",
+      "link": "http://www.asahi.com/articles/ASVDG7JXQVDGUHBI00ZM.html?ref=rss",
+      "pubDate": "2026-12-16T07:30:00+00:00",
+      "image": "",
+      "source": "朝日新聞",
+      "sid": "s2"
+    },
+    {
+      "id": "http://www.asahi.com/articles/ASVDJ2BWMVDJUHBI01RM.html?ref=rss",
+      "title": "ロシア、G20首脳会議で「復権」アピール　米高官と親密写真を公開",
+      "link": "http://www.asahi.com/articles/ASVDJ2BWMVDJUHBI01RM.html?ref=rss",
+      "pubDate": "2026-12-16T07:30:00+00:00",
+      "image": "",
+      "source": "朝日新聞",
+      "sid": "s2"
+    },
+    {
+      "id": "http://www.asahi.com/articles/ASVDH3PL2VDHULFA004M.html?ref=rss",
+      "title": "韓国の訪日客1千万人　料金3分の1、ゴルフ熱で急増する地方都市",
+      "link": "http://www.asahi.com/articles/ASVDH3PL2VDHULFA004M.html?ref=rss",
+      "pubDate": "2026-12-16T07:26:35+00:00",
+      "image": "",
+      "source": "朝日新聞",
+      "sid": "s2"
+    },
+    {
+      "id": "https://news.web.nhk/newsweb/na/nd-20261216de92448",
+      "title": "南鳥島沖海底レアアース“2030年代前半の生産開始目指し検討”",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261216de92448",
+      "pubDate": "2026-12-16T07:25:00+00:00",
+      "image": "",
+      "source": "NHK ニュース",
+      "sid": "s1"
+    },
+    {
+      "id": "https://news.web.nhk/newsweb/na/nd-20261216de92439",
+      "title": "参院野党6党 参院特別委“関文科相ら出席で十分な質疑時間を”",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261216de92439",
+      "pubDate": "2026-12-16T07:18:00+00:00",
+      "image": "",
+      "source": "NHK ニュース",
+      "sid": "s1"
+    },
+    {
+      "id": "https://mainichi.jp/articles/20261216/k00/00m/310/147000c",
+      "title": "エンゼルス菊池「自分の意思で決めて」　横浜・織田投手にエール",
+      "link": "https://mainichi.jp/articles/20261216/k00/00m/310/147000c",
+      "pubDate": "2026-12-16T07:17:43+00:00",
+      "image": "",
+      "source": "毎日新聞",
+      "sid": "s7"
+    },
+    {
+      "id": "https://news.web.nhk/newsweb/na/nd-20261216de92321",
+      "title": "日経平均株価 小幅に値下がり 午後は買い戻し強まる",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261216de92321",
+      "pubDate": "2026-12-16T07:10:51+00:00",
+      "image": "",
+      "source": "NHK ニュース",
+      "sid": "s1"
+    },
+    {
+      "id": "https://www.youtube.com/watch?v=v_IG__DtakQ",
+      "title": "福岡県議の韓国訪問マッサージ代を公費支出　バス代水増しで費用を捻出（2026年12月16日）",
+      "link": "https://www.youtube.com/watch?v=v_IG__DtakQ",
+      "pubDate": "2026-12-16T07:10:43+00:00",
+      "image": "https://i3.ytimg.com/vi/v_IG__DtakQ/hqdefault.jpg",
+      "source": "FNNプライムオンライン",
+      "sid": "s6"
+    },
+    {
+      "id": "https://www.youtube.com/watch?v=3fk-eAe0d1Q",
+      "title": "三幸製菓火災初公判　元幹部4人が過失認める　6人死亡　過去に同様の火災繰り返す　新潟地裁（2026年12月16日）",
+      "link": "https://www.youtube.com/watch?v=3fk-eAe0d1Q",
+      "pubDate": "2026-12-16T07:08:44+00:00",
+      "image": "https://i4.ytimg.com/vi/3fk-eAe0d1Q/hqdefault.jpg",
+      "source": "FNNプライムオンライン",
+      "sid": "s6"
+    },
+    {
+      "id": "https://mainichi.jp/articles/20261215/k00/00m/020/212000c",
+      "title": "「税」のカタチ:「消費減税はギャンブル」経済学者が危惧する政府の楽観シナリオ",
+      "link": "https://mainichi.jp/articles/20261215/k00/00m/020/212000c",
+      "pubDate": "2026-12-16T07:00:26+00:00",
+      "image": "",
+      "source": "毎日新聞",
+      "sid": "s7"
+    },
+    {
+      "id": "http://www.asahi.com/articles/ASVDH2S9SVDHUCVL01TM.html?ref=rss",
+      "title": "雑誌「装苑」が定期刊行終了へ　デジタルメディアに一本化",
+      "link": "http://www.asahi.com/articles/ASVDH2S9SVDHUCVL01TM.html?ref=rss",
+      "pubDate": "2026-12-16T07:00:00+00:00",
+      "image": "",
+      "source": "朝日新聞",
+      "sid": "s2"
+    },
+    {
+      "id": "https://news.web.nhk/newsweb/na/nd-20261216de92409",
+      "title": "アスベスト労災 15年連続で1000人超",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261216de92409",
+      "pubDate": "2026-12-16T06:53:00+00:00",
+      "image": "",
+      "source": "NHK ニュース",
+      "sid": "s1"
+    },
+    {
+      "id": "https://mainichi.jp/articles/20261216/k00/00m/310/135000c",
+      "title": "映画「東京上空300メートル」　18日から群馬県内でも初上映",
+      "link": "https://mainichi.jp/articles/20261216/k00/00m/310/135000c",
+      "pubDate": "2026-12-16T06:41:35+00:00",
+      "image": "",
+      "source": "毎日新聞",
+      "sid": "s7"
+    },
+    {
+      "id": "https://news.web.nhk/newsweb/na/nd-20261216de92349",
+      "title": "福岡県議会の海外活動 議員のマッサージ費用も公費から支出か",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261216de92349",
+      "pubDate": "2026-12-16T06:40:00+00:00",
+      "image": "",
+      "source": "NHK ニュース",
+      "sid": "s1"
+    },
+    {
+      "id": "https://news.web.nhk/newsweb/na/nd-20261216de92408",
+      "title": "租税特別措置 適用額上位10社の社名公表へ",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261216de92408",
+      "pubDate": "2026-12-16T06:36:00+00:00",
+      "image": "",
+      "source": "NHK ニュース",
+      "sid": "s1"
+    },
+    {
+      "id": "http://www.asahi.com/articles/ASVDJ22DTVDJUTIL00SM.html?ref=rss",
+      "title": "赤羽の住宅から乳児遺体　「助けて下さい」留学生の女性から110番",
+      "link": "http://www.asahi.com/articles/ASVDJ22DTVDJUTIL00SM.html?ref=rss",
+      "pubDate": "2026-12-16T06:35:00+00:00",
+      "image": "",
+      "source": "朝日新聞",
+      "sid": "s2"
+    },
+    {
+      "id": "http://www.asahi.com/articles/ASVDJ1JSJVDJUHBI01CM.html?ref=rss",
+      "title": "米ミネソタ州で市民に発砲の国境警備隊員、殺人容疑訴追　地元検察官",
+      "link": "http://www.asahi.com/articles/ASVDJ1JSJVDJUHBI01CM.html?ref=rss",
+      "pubDate": "2026-12-16T06:30:00+00:00",
+      "image": "",
+      "source": "朝日新聞",
+      "sid": "s2"
+    },
+    {
+      "id": "https://www.youtube.com/watch?v=dCaz8nER_4Q",
+      "title": "【数値で読みとく企業価値】あの会社、本当に強い？ 数値で読み解く企業価値【NIKKEI LIVE】",
+      "link": "https://www.youtube.com/watch?v=dCaz8nER_4Q",
+      "pubDate": "2026-12-16T06:21:28+00:00",
+      "image": "https://i1.ytimg.com/vi/dCaz8nER_4Q/hqdefault.jpg",
+      "source": "日本経済新聞",
+      "sid": "s10"
+    },
+    {
+      "id": "http://www.asahi.com/articles/ASVDH118SVDHTIPE02MM.html?ref=rss",
+      "title": "「農地集約に政治の決断を」農業多角化・DX化進める若手社長の思い",
+      "link": "http://www.asahi.com/articles/ASVDH118SVDHTIPE02MM.html?ref=rss",
+      "pubDate": "2026-12-16T06:00:00+00:00",
+      "image": "",
+      "source": "朝日新聞",
+      "sid": "s2"
+    },
+    {
+      "id": "https://news.web.nhk/newsweb/na/nd-20261216de92314",
+      "title": "新潟「三幸製菓」6人死亡火災 当時の幹部4人が起訴内容認める",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261216de92314",
+      "pubDate": "2026-12-16T05:45:41+00:00",
+      "image": "",
+      "source": "NHK ニュース",
+      "sid": "s1"
+    },
+    {
+      "id": "https://news.web.nhk/newsweb/na/nd-20261216de92378",
+      "title": "国民 安保3文書“サイバーや認知戦強化 非核三原則堅持”提言",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261216de92378",
+      "pubDate": "2026-12-16T05:45:20+00:00",
+      "image": "",
+      "source": "NHK ニュース",
+      "sid": "s1"
+    },
+    {
+      "id": "http://www.asahi.com/articles/ASVDJ1J2SVDJUTIL01CM.html?ref=rss",
+      "title": "ウィシュマさん遺族「国は控訴しないで」　一審敗訴の法務省に要望",
+      "link": "http://www.asahi.com/articles/ASVDJ1J2SVDJUTIL01CM.html?ref=rss",
+      "pubDate": "2026-12-16T05:30:55+00:00",
+      "image": "",
+      "source": "朝日新聞",
+      "sid": "s2"
+    },
+    {
+      "id": "https://www.youtube.com/shorts/ioLXNPGtTHk",
+      "title": "【イギリス高級アドベントカレンダーが人気】販売価格の6倍超の高級コスメ詰め合わせも #Shorts",
+      "link": "https://www.youtube.com/shorts/ioLXNPGtTHk",
+      "pubDate": "2026-12-16T05:16:29+00:00",
+      "image": "https://i2.ytimg.com/vi/ioLXNPGtTHk/hqdefault.jpg",
+      "source": "日本経済新聞",
+      "sid": "s10"
+    },
+    {
+      "id": "https://news.web.nhk/newsweb/na/nd-20261216de92382",
+      "title": "自動車重量税 EVに4200円～9400円の特例加算案了承 自民税調",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261216de92382",
+      "pubDate": "2026-12-16T05:12:00+00:00",
+      "image": "",
+      "source": "NHK ニュース",
+      "sid": "s1"
+    },
+    {
+      "id": "https://news.web.nhk/newsweb/na/nd-20261216de92367",
+      "title": "入管収容女性死亡 判決受け遺族が控訴断念求める申し入れ",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261216de92367",
+      "pubDate": "2026-12-16T05:02:00+00:00",
+      "image": "",
+      "source": "NHK ニュース",
+      "sid": "s1"
+    },
+    {
+      "id": "https://news.web.nhk/newsweb/na/nd-20261216de92232",
+      "title": "火星を初めてカメラで捉えた 火星探査機「MMX」の画像公開",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261216de92232",
+      "pubDate": "2026-12-16T04:47:36+00:00",
+      "image": "",
+      "source": "NHK ニュース",
+      "sid": "s1"
+    },
+    {
+      "id": "https://news.web.nhk/newsweb/na/nd-20261215de91882",
+      "title": "【動画】Pickup NEWS（12月16日）",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261215de91882",
+      "pubDate": "2026-12-16T04:47:18+00:00",
+      "image": "",
+      "source": "NHK ニュース",
+      "sid": "s1"
+    },
+    {
+      "id": "http://www.asahi.com/articles/ASVDJ1D91VDJOXIE021M.html?ref=rss",
+      "title": "三幸製菓元CEO、起訴内容を認める　2022年の6人死亡工場火災",
+      "link": "http://www.asahi.com/articles/ASVDJ1D91VDJOXIE021M.html?ref=rss",
+      "pubDate": "2026-12-16T04:33:42+00:00",
+      "image": "",
+      "source": "朝日新聞",
+      "sid": "s2"
+    },
+    {
+      "id": "https://news.web.nhk/newsweb/na/nd-20261216de92335",
+      "title": "松山城で年末恒例の大掃除 新年迎える準備進む",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261216de92335",
+      "pubDate": "2026-12-16T03:46:00+00:00",
+      "image": "",
+      "source": "NHK ニュース",
+      "sid": "s1"
+    },
+    {
+      "id": "https://news.web.nhk/newsweb/na/nd-20261216de92228",
+      "title": "高市首相“防衛省 報告含め反省 改善すべき”陸自隊員死亡事件",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261216de92228",
+      "pubDate": "2026-12-16T03:34:00+00:00",
+      "image": "",
+      "source": "NHK ニュース",
+      "sid": "s1"
+    },
+    {
+      "id": "https://news.web.nhk/newsweb/na/nd-20261216de92305",
+      "title": "錢高組 約1億円所得隠し指摘 ベトナム工事でリベート得たか",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261216de92305",
+      "pubDate": "2026-12-16T03:30:00+00:00",
+      "image": "",
+      "source": "NHK ニュース",
+      "sid": "s1"
+    },
+    {
+      "id": "https://www.youtube.com/shorts/Lqrt_2cX-tA",
+      "title": "【「りくりゅう」結婚発表　フィギュアスケートペア五輪金メダル】 #Shorts",
+      "link": "https://www.youtube.com/shorts/Lqrt_2cX-tA",
+      "pubDate": "2026-12-16T03:16:18+00:00",
+      "image": "https://i1.ytimg.com/vi/Lqrt_2cX-tA/hqdefault.jpg",
+      "source": "日本経済新聞",
+      "sid": "s10"
+    },
+    {
+      "id": "https://news.web.nhk/newsweb/na/nd-20261216de92315",
+      "title": "企業・団体献金規制強化法案審議入り 公明・立民が参院に提出",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261216de92315",
+      "pubDate": "2026-12-16T03:16:00+00:00",
+      "image": "",
+      "source": "NHK ニュース",
+      "sid": "s1"
+    },
+    {
+      "id": "http://www.asahi.com/articles/ASVDJ0VC8VDJPTIL002M.html?ref=rss",
+      "title": "銭高組が1億円所得隠し　ベトナム工事めぐり外注費水増し、国税指摘",
+      "link": "http://www.asahi.com/articles/ASVDJ0VC8VDJPTIL002M.html?ref=rss",
+      "pubDate": "2026-12-16T03:12:35+00:00",
+      "image": "",
+      "source": "朝日新聞",
+      "sid": "s2"
+    },
+    {
+      "id": "https://news.web.nhk/newsweb/na/nd-20261216de92291",
+      "title": "「“訓練”参加を口外で隊員に金銭要求」遺族が防衛省に伝える",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261216de92291",
+      "pubDate": "2026-12-16T03:01:00+00:00",
+      "image": "",
+      "source": "NHK ニュース",
+      "sid": "s1"
+    },
+    {
+      "id": "https://news.web.nhk/newsweb/na/nd-20261216de92229",
+      "title": "【発表】紅白歌合戦 ゲスト審査員8人決まる",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261216de92229",
+      "pubDate": "2026-12-16T02:58:02+00:00",
+      "image": "",
+      "source": "NHK ニュース",
+      "sid": "s1"
+    },
+    {
+      "id": "https://news.web.nhk/newsweb/na/nd-20261216de92212",
+      "title": "11月の貿易収支 1兆2166億円の赤字 赤字は7か月連続",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261216de92212",
+      "pubDate": "2026-12-16T02:15:00+00:00",
+      "image": "",
+      "source": "NHK ニュース",
+      "sid": "s1"
+    },
+    {
+      "id": "https://news.web.nhk/newsweb/na/nd-20261216de92201",
+      "title": "高市首相 トランプ大統領と会談“近く国家安保戦略発表”",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261216de92201",
+      "pubDate": "2026-12-16T02:14:02+00:00",
+      "image": "",
+      "source": "NHK ニュース",
+      "sid": "s1"
+    },
+    {
+      "id": "https://news.web.nhk/newsweb/na/nd-20261216de92220",
+      "title": "きょうのおはBiz 12/16(水) 金融機関にAIの防御的活用呼びかけ",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261216de92220",
+      "pubDate": "2026-12-16T02:11:14+00:00",
+      "image": "",
+      "source": "NHK ニュース",
+      "sid": "s1"
+    },
+    {
+      "id": "https://www.youtube.com/watch?v=10nsyC9w9sk",
+      "title": "【G20サミット】会議が終了  トランプ大統領  中国・習主席との「蜜月」強調 ──国際ニュース（日テレNEWS LIVE）",
+      "link": "https://www.youtube.com/watch?v=10nsyC9w9sk",
+      "pubDate": "2026-12-16T01:55:12+00:00",
+      "image": "https://i2.ytimg.com/vi/10nsyC9w9sk/hqdefault.jpg",
+      "source": "日テレNEWS",
+      "sid": "s3"
+    },
+    {
+      "id": "https://news.web.nhk/newsweb/na/nd-20261216de92223",
+      "title": "高市首相動静12月15日",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261216de92223",
+      "pubDate": "2026-12-16T01:39:37+00:00",
+      "image": "",
+      "source": "NHK ニュース",
+      "sid": "s1"
+    },
+    {
+      "id": "http://www.asahi.com/articles/ASVDJ051GVDJULFA02MM.html?ref=rss",
+      "title": "高市首相「防衛省は反省し、改善すべき」　私的な「訓練」で報告遅れ",
+      "link": "http://www.asahi.com/articles/ASVDJ051GVDJULFA02MM.html?ref=rss",
+      "pubDate": "2026-12-16T01:13:29+00:00",
+      "image": "",
+      "source": "朝日新聞",
+      "sid": "s2"
+    },
+    {
+      "id": "https://news.web.nhk/newsweb/na/nd-20261216de92208",
+      "title": "高市首相 日米首脳会談で“国家安保戦略近く発表”伝える",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261216de92208",
+      "pubDate": "2026-12-16T01:00:00+00:00",
+      "image": "",
+      "source": "NHK ニュース",
+      "sid": "s1"
+    },
+    {
+      "id": "http://www.asahi.com/articles/ASVDH7TD9VDHPTQP001M.html?ref=rss",
+      "title": "りくりゅうが結婚発表　三浦璃来さん木原龍一さん「支え合いながら」",
+      "link": "http://www.asahi.com/articles/ASVDH7TD9VDHPTQP001M.html?ref=rss",
+      "pubDate": "2026-12-15T23:44:20+00:00",
+      "image": "",
+      "source": "朝日新聞",
+      "sid": "s2"
+    },
+    {
+      "id": "https://www.youtube.com/shorts/hPdyG9BH9oY",
+      "title": "【2歳以上から有料】JALが国内線で年齢引き下げ #Shorts",
+      "link": "https://www.youtube.com/shorts/hPdyG9BH9oY",
+      "pubDate": "2026-12-15T23:16:22+00:00",
+      "image": "https://i1.ytimg.com/vi/hPdyG9BH9oY/hqdefault.jpg",
+      "source": "日本経済新聞",
+      "sid": "s10"
+    },
+    {
+      "id": "https://news.web.nhk/newsweb/na/nd-20261216de92206",
+      "title": "ブラジル カナダ メキシコ 貿易拡大などで新たな枠組み",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261216de92206",
+      "pubDate": "2026-12-15T23:15:18+00:00",
+      "image": "",
+      "source": "NHK ニュース",
+      "sid": "s1"
+    },
+    {
+      "id": "https://news.web.nhk/newsweb/na/nd-20261216de92176",
+      "title": "G20首脳宣言 日本提案踏まえ“重要鉱物など輸出規制回避”",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261216de92176",
+      "pubDate": "2026-12-15T22:51:15+00:00",
+      "image": "",
+      "source": "NHK ニュース",
+      "sid": "s1"
+    },
     {
       "id": "https://news.web.nhk/newsweb/na/nd-20261216de92200",
       "title": "“りくりゅう”ペアの三浦璃来さんと木原龍一さんが結婚発表",
       "link": "https://news.web.nhk/newsweb/na/nd-20261216de92200",
-      "pubDate": "2026-12-15T22:29:13+00:00",
+      "pubDate": "2026-12-15T22:29:00+00:00",
       "image": "",
       "source": "NHK ニュース",
       "sid": "s1"
     },
     {
       "id": "https://news.web.nhk/newsweb/na/nd-20261216de92180",
-      "title": "ベネズエラ 1,000人以上「恩赦」 マチャド氏の側近も自由に",
+      "title": "ベネズエラ 1000人以上「恩赦」 マチャド氏の側近も自由に",
       "link": "https://news.web.nhk/newsweb/na/nd-20261216de92180",
-      "pubDate": "2026-12-15T22:20:43+00:00",
+      "pubDate": "2026-12-15T22:20:00+00:00",
       "image": "",
       "source": "NHK ニュース",
       "sid": "s1"
-    },
-    {
-      "id": "https://www.youtube.com/watch?v=TR_in3oRkgQ",
-      "title": "【速報】高市首相  トランプ大統領と首脳会談  約35分にわたり",
-      "link": "https://www.youtube.com/watch?v=TR_in3oRkgQ",
-      "pubDate": "2026-12-15T22:17:53+00:00",
-      "image": "https://i1.ytimg.com/vi/TR_in3oRkgQ/hqdefault.jpg",
-      "source": "日テレNEWS",
-      "sid": "s3"
-    },
-    {
-      "id": "https://www.youtube.com/watch?v=NDN4V-bwya4",
-      "title": "【ライブ】米中首脳会談　G20サミットをおえて ── 国際ニュースライブ（日テレNEWS LIVE）",
-      "link": "https://www.youtube.com/watch?v=NDN4V-bwya4",
-      "pubDate": "2026-12-15T22:15:19+00:00",
-      "image": "https://i3.ytimg.com/vi/NDN4V-bwya4/hqdefault.jpg",
-      "source": "日テレNEWS",
-      "sid": "s3"
-    },
-    {
-      "id": "https://mainichi.jp/articles/20261214/k00/00m/310/077000c",
-      "title": "車内をクリスマス仕様に　秋田の路線バスで小学生たちが飾り付け",
-      "link": "https://mainichi.jp/articles/20261214/k00/00m/310/077000c",
-      "pubDate": "2026-12-15T22:15:09+00:00",
-      "image": "",
-      "source": "毎日新聞",
-      "sid": "s7"
     },
     {
       "id": "https://news.web.nhk/newsweb/na/nd-20261216de92198",
@@ -54,78 +1485,6 @@
       "image": "",
       "source": "NHK ニュース",
       "sid": "s1"
-    },
-    {
-      "id": "https://www.youtube.com/watch?v=kWb8hao_eSw",
-      "title": "【ライブ】高市首相 内外記者会見　G20サミットをおえて ── 政治ニュースライブ［2026年12月16日］（日テレNEWS LIVE）",
-      "link": "https://www.youtube.com/watch?v=kWb8hao_eSw",
-      "pubDate": "2026-12-15T22:04:26+00:00",
-      "image": "https://i4.ytimg.com/vi/kWb8hao_eSw/hqdefault.jpg",
-      "source": "日テレNEWS",
-      "sid": "s3"
-    },
-    {
-      "id": "https://www.youtube.com/watch?v=tg66XRl1RRg",
-      "title": "【なるほどッ！】世界が注目！｢新潟｣選ばれるワケ  2つのアメリカ有力雑誌が｢2027年訪れるべき場所｣に選出",
-      "link": "https://www.youtube.com/watch?v=tg66XRl1RRg",
-      "pubDate": "2026-12-15T22:00:29+00:00",
-      "image": "https://i1.ytimg.com/vi/tg66XRl1RRg/hqdefault.jpg",
-      "source": "日テレNEWS",
-      "sid": "s3"
-    },
-    {
-      "id": "https://mainichi.jp/articles/20261215/k00/00m/040/083000c",
-      "title": "その天然キノコ、本当に安全？　フリマ出品続々、運営側の見解は",
-      "link": "https://mainichi.jp/articles/20261215/k00/00m/040/083000c",
-      "pubDate": "2026-12-15T22:00:14+00:00",
-      "image": "",
-      "source": "毎日新聞",
-      "sid": "s7"
-    },
-    {
-      "id": "http://www.asahi.com/articles/ASVDG1FKRVDGULLI00CM.html?ref=rss",
-      "title": "リードにつないでいたのになぜ？　散歩中にかみつく犬の事故、急増中",
-      "link": "http://www.asahi.com/articles/ASVDG1FKRVDGULLI00CM.html?ref=rss",
-      "pubDate": "2026-12-15T22:00:00+00:00",
-      "image": "",
-      "source": "朝日新聞",
-      "sid": "s2"
-    },
-    {
-      "id": "http://www.asahi.com/articles/ASVDH2Q2WVDHPLFA008M.html?ref=rss",
-      "title": "宝HD、16日に臨時株主総会　米ファンドが社外取3人の交代を要求",
-      "link": "http://www.asahi.com/articles/ASVDH2Q2WVDHPLFA008M.html?ref=rss",
-      "pubDate": "2026-12-15T22:00:00+00:00",
-      "image": "",
-      "source": "朝日新聞",
-      "sid": "s2"
-    },
-    {
-      "id": "http://www.asahi.com/articles/ASVDH35N8VDHULFA020M.html?ref=rss",
-      "title": "非常時は外国船を日本籍に　「チャーターイン制度」導入へ法改正検討",
-      "link": "http://www.asahi.com/articles/ASVDH35N8VDHULFA020M.html?ref=rss",
-      "pubDate": "2026-12-15T22:00:00+00:00",
-      "image": "",
-      "source": "朝日新聞",
-      "sid": "s2"
-    },
-    {
-      "id": "http://www.asahi.com/articles/ASVDH3GQTVDHULFA012M.html?ref=rss",
-      "title": "高市政権の「責任ある積極財政」　高成長頼みの思惑にはらむ危うさ",
-      "link": "http://www.asahi.com/articles/ASVDH3GQTVDHULFA012M.html?ref=rss",
-      "pubDate": "2026-12-15T22:00:00+00:00",
-      "image": "",
-      "source": "朝日新聞",
-      "sid": "s2"
-    },
-    {
-      "id": "http://www.asahi.com/articles/ASVDH26HWVDHUTNB001M.html?ref=rss",
-      "title": "敬老金の縮小、提案撤回　議会「高齢者の楽しみ」と主張　埼玉・羽生",
-      "link": "http://www.asahi.com/articles/ASVDH26HWVDHUTNB001M.html?ref=rss",
-      "pubDate": "2026-12-15T22:00:00+00:00",
-      "image": "",
-      "source": "朝日新聞",
-      "sid": "s2"
     },
     {
       "id": "http://www.asahi.com/articles/ASVDG15MKVDGUTPB00KM.html?ref=rss",
@@ -146,37 +1505,10 @@
       "sid": "s2"
     },
     {
-      "id": "https://www.youtube.com/watch?v=UYveJaIuo3I",
-      "title": "ロシアで拘束の北海道新聞・今井記者　来年3月までの勾留延長に弁護側が不服申し立て　審理は年明け以降か｜TBS NEWS DIG",
-      "link": "https://www.youtube.com/watch?v=UYveJaIuo3I",
-      "pubDate": "2026-12-15T21:59:28+00:00",
-      "image": "https://i2.ytimg.com/vi/UYveJaIuo3I/hqdefault.jpg",
-      "source": "TBS NEWS DIG",
-      "sid": "s5"
-    },
-    {
-      "id": "http://www.asahi.com/articles/ASVB83VWFVB8UEFT00JM.html?ref=rss",
-      "title": "【随時更新】個人情報の漏洩の恐れ、公表した主な企業一覧",
-      "link": "http://www.asahi.com/articles/ASVB83VWFVB8UEFT00JM.html?ref=rss",
-      "pubDate": "2026-12-15T21:57:16+00:00",
-      "image": "",
-      "source": "朝日新聞",
-      "sid": "s2"
-    },
-    {
-      "id": "https://news.web.nhk/newsweb/na/nd-20261215de91882",
-      "title": "【動画】Pickup NEWS（12月16日）",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261215de91882",
-      "pubDate": "2026-12-15T21:53:59+00:00",
-      "image": "",
-      "source": "NHK ニュース",
-      "sid": "s1"
-    },
-    {
       "id": "https://news.web.nhk/newsweb/na/nd-20261216de92182",
       "title": "米大統領 イスラエル新首相と会談でイラン対応方針決定へ",
       "link": "https://news.web.nhk/newsweb/na/nd-20261216de92182",
-      "pubDate": "2026-12-15T21:52:35+00:00",
+      "pubDate": "2026-12-15T21:52:00+00:00",
       "image": "",
       "source": "NHK ニュース",
       "sid": "s1"
@@ -185,19 +1517,10 @@
       "id": "https://news.web.nhk/newsweb/na/nd-20261216de92178",
       "title": "ICCがヨーロッパ議会「サハロフ賞」を受賞 法の支配訴え",
       "link": "https://news.web.nhk/newsweb/na/nd-20261216de92178",
-      "pubDate": "2026-12-15T21:41:21+00:00",
+      "pubDate": "2026-12-15T21:41:00+00:00",
       "image": "",
       "source": "NHK ニュース",
       "sid": "s1"
-    },
-    {
-      "id": "https://www.youtube.com/watch?v=Plcz-OzjPKg",
-      "title": "西から天気下り坂　関東は南部中心に曇りで寒さ続く　北日本晴れるが路面凍結注意｜TBS NEWS DIG",
-      "link": "https://www.youtube.com/watch?v=Plcz-OzjPKg",
-      "pubDate": "2026-12-15T21:40:02+00:00",
-      "image": "https://i1.ytimg.com/vi/Plcz-OzjPKg/hqdefault.jpg",
-      "source": "TBS NEWS DIG",
-      "sid": "s5"
     },
     {
       "id": "https://news.web.nhk/newsweb/na/nd-20261216de92195",
@@ -209,58 +1532,13 @@
       "sid": "s1"
     },
     {
-      "id": "http://www.asahi.com/articles/ASVDH6S3ZVDHUHBI02WM.html?ref=rss",
-      "title": "G20、「ドラル宣言」で閉幕　トランプ氏「成功」も溝あらわに",
-      "link": "http://www.asahi.com/articles/ASVDH6S3ZVDHUHBI02WM.html?ref=rss",
-      "pubDate": "2026-12-15T21:28:30+00:00",
-      "image": "",
-      "source": "朝日新聞",
-      "sid": "s2"
-    },
-    {
-      "id": "https://www.youtube.com/watch?v=dmF94MRAb0M",
-      "title": "車2台が衝突　歩行者ら巻き込まれ2人死傷　埼玉・川口市(2026年12月16日)",
-      "link": "https://www.youtube.com/watch?v=dmF94MRAb0M",
-      "pubDate": "2026-12-15T21:27:59+00:00",
-      "image": "https://i1.ytimg.com/vi/dmF94MRAb0M/hqdefault.jpg",
-      "source": "テレ朝NEWS",
-      "sid": "s4"
-    },
-    {
-      "id": "https://www.youtube.com/watch?v=QAsL4JZXMNM",
-      "title": "トランプ氏 G20閉幕後に米中首脳会談へ　今年4回目 石油やAIを議論か(2026年12月16日)",
-      "link": "https://www.youtube.com/watch?v=QAsL4JZXMNM",
-      "pubDate": "2026-12-15T21:27:32+00:00",
-      "image": "https://i2.ytimg.com/vi/QAsL4JZXMNM/hqdefault.jpg",
-      "source": "テレ朝NEWS",
-      "sid": "s4"
-    },
-    {
-      "id": "https://www.youtube.com/watch?v=-ZE_uBFy10E",
-      "title": "パーク24社長が引責辞任　免許証の画像漏洩問題　代表権のない会長に(2026年12月16日)",
-      "link": "https://www.youtube.com/watch?v=-ZE_uBFy10E",
-      "pubDate": "2026-12-15T21:27:20+00:00",
-      "image": "https://i2.ytimg.com/vi/-ZE_uBFy10E/hqdefault.jpg",
-      "source": "テレ朝NEWS",
-      "sid": "s4"
-    },
-    {
       "id": "https://news.web.nhk/newsweb/na/nd-20261216de92184",
       "title": "イスラエル 新政権下でもガザ攻撃続く“30人超死亡”",
       "link": "https://news.web.nhk/newsweb/na/nd-20261216de92184",
-      "pubDate": "2026-12-15T21:24:18+00:00",
+      "pubDate": "2026-12-15T21:24:00+00:00",
       "image": "",
       "source": "NHK ニュース",
       "sid": "s1"
-    },
-    {
-      "id": "https://www.youtube.com/watch?v=DhiD-eg7bBI",
-      "title": "フィリピン残留2世の女性来日　生き別れた父の親族と対面「父の墓前で手紙を」(2026年12月16日)",
-      "link": "https://www.youtube.com/watch?v=DhiD-eg7bBI",
-      "pubDate": "2026-12-15T21:23:53+00:00",
-      "image": "https://i1.ytimg.com/vi/DhiD-eg7bBI/hqdefault.jpg",
-      "source": "テレ朝NEWS",
-      "sid": "s4"
     },
     {
       "id": "https://news.web.nhk/newsweb/na/nd-20261215de92142",
@@ -272,184 +1550,13 @@
       "sid": "s1"
     },
     {
-      "id": "https://www.youtube.com/watch?v=2GdZlz7ZnYE",
-      "title": "高市総理　習近平国家主席と立ち話　通訳交え1分半ほど　G20会場で(2026年12月16日)",
-      "link": "https://www.youtube.com/watch?v=2GdZlz7ZnYE",
-      "pubDate": "2026-12-15T21:16:45+00:00",
-      "image": "https://i3.ytimg.com/vi/2GdZlz7ZnYE/hqdefault.jpg",
-      "source": "テレ朝NEWS",
-      "sid": "s4"
-    },
-    {
-      "id": "https://mainichi.jp/articles/20261214/k00/00m/310/069000c",
-      "title": "北海道の老舗ホテルをリノベ　「人間交差点」と呼ばれる総支配人",
-      "link": "https://mainichi.jp/articles/20261214/k00/00m/310/069000c",
-      "pubDate": "2026-12-15T21:15:15+00:00",
-      "image": "",
-      "source": "毎日新聞",
-      "sid": "s7"
-    },
-    {
-      "id": "http://www.asahi.com/articles/ASVDH6VM6VDHUHBI002M.html?ref=rss",
-      "title": "「急に具合が悪くなる」「ゴジラ」　米アカデミー賞の候補リスト入り",
-      "link": "http://www.asahi.com/articles/ASVDH6VM6VDHUHBI002M.html?ref=rss",
-      "pubDate": "2026-12-15T21:07:26+00:00",
-      "image": "",
-      "source": "朝日新聞",
-      "sid": "s2"
-    },
-    {
-      "id": "https://www.youtube.com/watch?v=g9aDY0IMaYs",
-      "title": "ICCが「サハロフ賞」受賞 人権や民主主義の擁護に貢献　EU議会　アメリカから制裁「権力者の責任追及阻むことが目的」｜TBS NEWS DIG",
-      "link": "https://www.youtube.com/watch?v=g9aDY0IMaYs",
-      "pubDate": "2026-12-15T21:04:48+00:00",
-      "image": "https://i4.ytimg.com/vi/g9aDY0IMaYs/hqdefault.jpg",
-      "source": "TBS NEWS DIG",
-      "sid": "s5"
-    },
-    {
-      "id": "https://news.web.nhk/newsweb/na/nd-20261216de92193",
-      "title": "G20閉幕 このあと米中首脳会談へ",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261216de92193",
-      "pubDate": "2026-12-15T21:01:00+00:00",
-      "image": "",
-      "source": "NHK ニュース",
-      "sid": "s1"
-    },
-    {
-      "id": "https://mainichi.jp/articles/20261208/k00/00m/020/203000c",
-      "title": "AI新世紀:未来学者が語る「ロボットにできないこと」日本に思わぬリスクも",
-      "link": "https://mainichi.jp/articles/20261208/k00/00m/020/203000c",
-      "pubDate": "2026-12-15T21:00:18+00:00",
-      "image": "",
-      "source": "毎日新聞",
-      "sid": "s7"
-    },
-    {
-      "id": "https://www.youtube.com/watch?v=qa-zV2Zc1QY",
-      "title": "データセンターが突如マンションに…「床が熱い」「汗だく」暮らしに異変　建設ラッシュも法整備が追い付かず“事務所”扱い【news23】｜TBS NEWS DIG",
-      "link": "https://www.youtube.com/watch?v=qa-zV2Zc1QY",
-      "pubDate": "2026-12-15T21:00:15+00:00",
-      "image": "https://i2.ytimg.com/vi/qa-zV2Zc1QY/hqdefault.jpg",
-      "source": "TBS NEWS DIG",
-      "sid": "s5"
-    },
-    {
-      "id": "https://www.youtube.com/watch?v=LtYnc7EdlQ4",
-      "title": "「マンジャロ」処方は適切か？厚労省が医療機関を初の実態調査へ…韓国人観光客が殺到する長崎・対馬では【news23】｜TBS NEWS DIG",
-      "link": "https://www.youtube.com/watch?v=LtYnc7EdlQ4",
-      "pubDate": "2026-12-15T21:00:14+00:00",
-      "image": "https://i1.ytimg.com/vi/LtYnc7EdlQ4/hqdefault.jpg",
-      "source": "TBS NEWS DIG",
-      "sid": "s5"
-    },
-    {
-      "id": "https://www.youtube.com/watch?v=kL_aAV3EqGA",
-      "title": "【ライブ】12/18 夜ニュースまとめ 最新情報を厳選してお届け ANN/テレ朝【LIVE】",
-      "link": "https://www.youtube.com/watch?v=kL_aAV3EqGA",
-      "pubDate": "2026-12-15T21:00:08+00:00",
-      "image": "https://i4.ytimg.com/vi/kL_aAV3EqGA/hqdefault.jpg",
-      "source": "テレ朝NEWS",
-      "sid": "s4"
-    },
-    {
-      "id": "http://www.asahi.com/articles/ASVDH2SGZVDHOIPE015M.html?ref=rss",
-      "title": "消防署内から市民装う「なりすまし投稿」　愛知・岩倉市が近く公表",
-      "link": "http://www.asahi.com/articles/ASVDH2SGZVDHOIPE015M.html?ref=rss",
-      "pubDate": "2026-12-15T21:00:00+00:00",
-      "image": "",
-      "source": "朝日新聞",
-      "sid": "s2"
-    },
-    {
-      "id": "http://www.asahi.com/articles/ASVDH3JHKVDHOIPE00BM.html?ref=rss",
-      "title": "責任能力巡り主張対立　陸自殺傷公判、浮かび上がる事件前後の状況",
-      "link": "http://www.asahi.com/articles/ASVDH3JHKVDHOIPE00BM.html?ref=rss",
-      "pubDate": "2026-12-15T21:00:00+00:00",
-      "image": "",
-      "source": "朝日新聞",
-      "sid": "s2"
-    },
-    {
-      "id": "http://www.asahi.com/articles/ASVDB43XRVDBULFA01FM.html?ref=rss",
-      "title": "証券取引等監視委の人員「5年で倍増を」自民党の伊藤達也調査会長",
-      "link": "http://www.asahi.com/articles/ASVDB43XRVDBULFA01FM.html?ref=rss",
-      "pubDate": "2026-12-15T21:00:00+00:00",
-      "image": "",
-      "source": "朝日新聞",
-      "sid": "s2"
-    },
-    {
-      "id": "http://www.asahi.com/articles/ASVDH2HVTVDHUHBI02DM.html?ref=rss",
-      "title": "娘の名はオーサカ　ウクライナ副首相、警報時に抱きしめて伝える言葉",
-      "link": "http://www.asahi.com/articles/ASVDH2HVTVDHUHBI02DM.html?ref=rss",
-      "pubDate": "2026-12-15T21:00:00+00:00",
-      "image": "",
-      "source": "朝日新聞",
-      "sid": "s2"
-    },
-    {
-      "id": "http://www.asahi.com/articles/ASVD813KLVD8UCVL03QM.html?ref=rss",
-      "title": "成長続ける「音楽サブスク」市場　ミュージシャンらの収益モデルは？",
-      "link": "http://www.asahi.com/articles/ASVD813KLVD8UCVL03QM.html?ref=rss",
-      "pubDate": "2026-12-15T21:00:00+00:00",
-      "image": "",
-      "source": "朝日新聞",
-      "sid": "s2"
-    },
-    {
-      "id": "http://www.asahi.com/articles/ASVD11DQFVD1UCVL00CM.html?ref=rss",
-      "title": "再生数を水増し　「ストリーミング詐欺」が奪うアーティストの収入",
-      "link": "http://www.asahi.com/articles/ASVD11DQFVD1UCVL00CM.html?ref=rss",
-      "pubDate": "2026-12-15T21:00:00+00:00",
-      "image": "",
-      "source": "朝日新聞",
-      "sid": "s2"
-    },
-    {
-      "id": "http://www.asahi.com/articles/ASVD80VGPVD8UCVL02VM.html?ref=rss",
-      "title": "身に覚えのない「詐欺」で曲が消えた　Xで相次ぐアーティストの訴え",
-      "link": "http://www.asahi.com/articles/ASVD80VGPVD8UCVL02VM.html?ref=rss",
-      "pubDate": "2026-12-15T21:00:00+00:00",
-      "image": "",
-      "source": "朝日新聞",
-      "sid": "s2"
-    },
-    {
-      "id": "https://www.youtube.com/watch?v=Tw4UPyeoRag",
-      "title": "G20首脳会議・2日目　トランプ大統領がAIへの過度な規制を「断固拒否」と表明　米中主導での安全性のルール作りも主張｜TBS NEWS DIG",
-      "link": "https://www.youtube.com/watch?v=Tw4UPyeoRag",
-      "pubDate": "2026-12-15T20:57:57+00:00",
-      "image": "https://i1.ytimg.com/vi/Tw4UPyeoRag/hqdefault.jpg",
-      "source": "TBS NEWS DIG",
-      "sid": "s5"
-    },
-    {
-      "id": "https://www.youtube.com/watch?v=0XGrHblJZiA",
-      "title": "タイムズカーを運営「パーク24」の西川社長が引責辞任へ　不正アクセス受け約660万件の個人情報が流出　後任に實貴孝夫氏｜TBS NEWS DIG",
-      "link": "https://www.youtube.com/watch?v=0XGrHblJZiA",
-      "pubDate": "2026-12-15T20:55:09+00:00",
-      "image": "https://i1.ytimg.com/vi/0XGrHblJZiA/hqdefault.jpg",
-      "source": "TBS NEWS DIG",
-      "sid": "s5"
-    },
-    {
       "id": "https://news.web.nhk/newsweb/na/nd-20261216de92183",
       "title": "ロシアとウクライナが500人ずつ捕虜を交換",
       "link": "https://news.web.nhk/newsweb/na/nd-20261216de92183",
-      "pubDate": "2026-12-15T20:50:28+00:00",
+      "pubDate": "2026-12-15T20:50:00+00:00",
       "image": "",
       "source": "NHK ニュース",
       "sid": "s1"
-    },
-    {
-      "id": "https://mainichi.jp/articles/20261215/k00/00m/310/269000c",
-      "title": "千葉・市川市議会が補正予算案を否決　グラウンド整備に反発",
-      "link": "https://mainichi.jp/articles/20261215/k00/00m/310/269000c",
-      "pubDate": "2026-12-15T20:45:08+00:00",
-      "image": "",
-      "source": "毎日新聞",
-      "sid": "s7"
     },
     {
       "id": "https://news.web.nhk/newsweb/na/nd-20261216de92177",
@@ -462,9 +1569,9 @@
     },
     {
       "id": "https://news.web.nhk/newsweb/na/nd-20261216de92181",
-      "title": "2032年五輪 馬術やゴルフなどが実施競技から外れる可能性",
+      "title": "2032年五輪 馬術 ゴルフなど実施競技から外れる可能性【詳報】",
       "link": "https://news.web.nhk/newsweb/na/nd-20261216de92181",
-      "pubDate": "2026-12-15T20:31:31+00:00",
+      "pubDate": "2026-12-15T20:31:00+00:00",
       "image": "",
       "source": "NHK ニュース",
       "sid": "s1"
@@ -488,24 +1595,6 @@
       "sid": "s1"
     },
     {
-      "id": "https://www.youtube.com/watch?v=lnov8jvt0YE",
-      "title": "【ニュースライブ】最新ニュースまとめ（Japan News Digest）（12月15日）｜TBS NEWS DIG",
-      "link": "https://www.youtube.com/watch?v=lnov8jvt0YE",
-      "pubDate": "2026-12-15T20:12:50+00:00",
-      "image": "https://i1.ytimg.com/vi/lnov8jvt0YE/hqdefault.jpg",
-      "source": "TBS NEWS DIG",
-      "sid": "s5"
-    },
-    {
-      "id": "https://www.youtube.com/watch?v=l_XUhiTw2uU",
-      "title": "【夜ニュースライブ】最新ニュースと生活情報（12月15日） ──THE LATEST NEWS SUMMARY（日テレNEWS LIVE）",
-      "link": "https://www.youtube.com/watch?v=l_XUhiTw2uU",
-      "pubDate": "2026-12-15T20:09:15+00:00",
-      "image": "https://i1.ytimg.com/vi/l_XUhiTw2uU/hqdefault.jpg",
-      "source": "日テレNEWS",
-      "sid": "s3"
-    },
-    {
       "id": "https://news.web.nhk/newsweb/na/nd-20261215de92140",
       "title": "宗教法人の不正利用 見極める判断項目をガイドライン案で明示",
       "link": "https://news.web.nhk/newsweb/na/nd-20261215de92140",
@@ -513,15 +1602,6 @@
       "image": "",
       "source": "NHK ニュース",
       "sid": "s1"
-    },
-    {
-      "id": "https://www.youtube.com/watch?v=5tfv7CpbEbU",
-      "title": "報道前に状況把握も小泉大臣に報告せず　荒井陸幕長「重く受け止めている」 “私的な訓練”で陸上自衛官死亡｜TBS NEWS DIG",
-      "link": "https://www.youtube.com/watch?v=5tfv7CpbEbU",
-      "pubDate": "2026-12-15T20:01:32+00:00",
-      "image": "https://i2.ytimg.com/vi/5tfv7CpbEbU/hqdefault.jpg",
-      "source": "TBS NEWS DIG",
-      "sid": "s5"
     },
     {
       "id": "https://news.web.nhk/newsweb/na/nd-20261215de92168",
@@ -542,67 +1622,22 @@
       "sid": "s1"
     },
     {
-      "id": "https://news.web.nhk/newsweb/na/nd-20261216de92176",
-      "title": "G20首脳宣言 日本提案踏まえ“重要鉱物など輸出規制回避”",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261216de92176",
-      "pubDate": "2026-12-15T19:34:00+00:00",
-      "image": "",
-      "source": "NHK ニュース",
-      "sid": "s1"
+      "id": "https://www.youtube.com/watch?v=3UWZzjU_BpA",
+      "title": "北海道でマイナス25℃　視界“真っ白”昼でも車はライト",
+      "link": "https://www.youtube.com/watch?v=3UWZzjU_BpA",
+      "pubDate": "2026-12-15T17:48:41+00:00",
+      "image": "https://i4.ytimg.com/vi/3UWZzjU_BpA/hqdefault.jpg",
+      "source": "FNNプライムオンライン",
+      "sid": "s6"
     },
     {
-      "id": "https://www.youtube.com/watch?v=70RWhZbi_ec",
-      "title": "非核三原則や原子力潜水艦めぐり意見に隔たり　自民・維新の実務者が引き続き議論へ　安保3文書改定｜TBS NEWS DIG",
-      "link": "https://www.youtube.com/watch?v=70RWhZbi_ec",
-      "pubDate": "2026-12-15T19:25:24+00:00",
-      "image": "https://i4.ytimg.com/vi/70RWhZbi_ec/hqdefault.jpg",
+      "id": "https://www.youtube.com/watch?v=nWzseHoCCzw",
+      "title": "【ニュースライブ】夜のニュース（Japan News Digest Live）最新情報など（12月16日）｜TBS NEWS DIG",
+      "link": "https://www.youtube.com/watch?v=nWzseHoCCzw",
+      "pubDate": "2026-12-15T17:28:11+00:00",
+      "image": "https://i3.ytimg.com/vi/nWzseHoCCzw/hqdefault.jpg",
       "source": "TBS NEWS DIG",
       "sid": "s5"
-    },
-    {
-      "id": "https://www.youtube.com/watch?v=fkEwBC8Q6rw",
-      "title": "たまごの小売価格が過去最高値を更新　鶏もも肉も最高値タイ　農水省調査｜TBS NEWS DIG",
-      "link": "https://www.youtube.com/watch?v=fkEwBC8Q6rw",
-      "pubDate": "2026-12-15T19:16:24+00:00",
-      "image": "https://i3.ytimg.com/vi/fkEwBC8Q6rw/hqdefault.jpg",
-      "source": "TBS NEWS DIG",
-      "sid": "s5"
-    },
-    {
-      "id": "https://www.youtube.com/watch?v=4n7-6XeIQTc",
-      "title": "ロシアとウクライナが最大規模の捕虜交換を開始　第1段階として双方500人が帰国｜TBS NEWS DIG",
-      "link": "https://www.youtube.com/watch?v=4n7-6XeIQTc",
-      "pubDate": "2026-12-15T19:06:52+00:00",
-      "image": "https://i1.ytimg.com/vi/4n7-6XeIQTc/hqdefault.jpg",
-      "source": "TBS NEWS DIG",
-      "sid": "s5"
-    },
-    {
-      "id": "https://www.youtube.com/watch?v=e4-IKdw1Mek",
-      "title": "【アメリカライブ】G20サミット開幕　トランプ大統領が中国との合意に期待感── 国際ニュース（日テレNEWS LIVE）",
-      "link": "https://www.youtube.com/watch?v=e4-IKdw1Mek",
-      "pubDate": "2026-12-15T17:36:15+00:00",
-      "image": "https://i2.ytimg.com/vi/e4-IKdw1Mek/hqdefault.jpg",
-      "source": "日テレNEWS",
-      "sid": "s3"
-    },
-    {
-      "id": "https://www.youtube.com/watch?v=Ptyt8A8Zvtw",
-      "title": "【G20サミット】米でG20サミット開幕　まもなく晩餐会　マスク氏らも招待 ──国際ニュース（日テレNEWS LIVE）",
-      "link": "https://www.youtube.com/watch?v=Ptyt8A8Zvtw",
-      "pubDate": "2026-12-15T17:28:36+00:00",
-      "image": "https://i1.ytimg.com/vi/Ptyt8A8Zvtw/hqdefault.jpg",
-      "source": "日テレNEWS",
-      "sid": "s3"
-    },
-    {
-      "id": "https://mainichi.jp/articles/20261216/k00/00m/030/003000c",
-      "title": "高市首相が習主席と立ち話　G20会場で1分半　前日には握手",
-      "link": "https://mainichi.jp/articles/20261216/k00/00m/030/003000c",
-      "pubDate": "2026-12-15T16:51:05+00:00",
-      "image": "",
-      "source": "毎日新聞",
-      "sid": "s7"
     },
     {
       "id": "http://www.asahi.com/articles/ASVDH5FDYVDHUTQP01TM.html?ref=rss",
@@ -614,141 +1649,6 @@
       "sid": "s2"
     },
     {
-      "id": "https://www.youtube.com/watch?v=tEQMakI9DEs",
-      "title": "小泉防衛大臣「知らないことを隠蔽するわけない」“私的訓練”参加の自衛隊員（25）死亡…なぜ「格闘技イベント」と報告？陸自トップの釈明【news23】｜TBS NEWS DIG",
-      "link": "https://www.youtube.com/watch?v=tEQMakI9DEs",
-      "pubDate": "2026-12-15T16:14:01+00:00",
-      "image": "https://i1.ytimg.com/vi/tEQMakI9DEs/hqdefault.jpg",
-      "source": "TBS NEWS DIG",
-      "sid": "s5"
-    },
-    {
-      "id": "https://www.youtube.com/watch?v=y7nTsPsn8cE",
-      "title": "陸幕長　純粋な格闘技イベントではない可能性を認識　隊員が「私的な訓練」で死亡(2026年12月15日)",
-      "link": "https://www.youtube.com/watch?v=y7nTsPsn8cE",
-      "pubDate": "2026-12-15T16:12:18+00:00",
-      "image": "https://i2.ytimg.com/vi/y7nTsPsn8cE/hqdefault.jpg",
-      "source": "テレ朝NEWS",
-      "sid": "s4"
-    },
-    {
-      "id": "https://www.youtube.com/watch?v=yLfPZTgZuss",
-      "title": "「小泉大臣の管理責任問われる」有識者会議座長が語る“自衛官死亡”防衛省の問題点【報道ステーション】(2026年12月15日)",
-      "link": "https://www.youtube.com/watch?v=yLfPZTgZuss",
-      "pubDate": "2026-12-15T16:08:28+00:00",
-      "image": "https://i2.ytimg.com/vi/yLfPZTgZuss/hqdefault.jpg",
-      "source": "テレ朝NEWS",
-      "sid": "s4"
-    },
-    {
-      "id": "https://www.youtube.com/watch?v=-Xp7clCKHC4",
-      "title": "【ライブ】参議院 政治改革特別委員会【LIVE】(2026年12月16日) ANN/テレ朝",
-      "link": "https://www.youtube.com/watch?v=-Xp7clCKHC4",
-      "pubDate": "2026-12-15T15:48:53+00:00",
-      "image": "https://i2.ytimg.com/vi/-Xp7clCKHC4/hqdefault.jpg",
-      "source": "テレ朝NEWS",
-      "sid": "s4"
-    },
-    {
-      "id": "https://www.youtube.com/watch?v=dx-kgUi4iVQ",
-      "title": "逮捕後に逃走…指名手配犯の“肉声入り新映像”公開　13年前の山梨・強盗致傷事件【報道ステーション】(2026年12月15日)",
-      "link": "https://www.youtube.com/watch?v=dx-kgUi4iVQ",
-      "pubDate": "2026-12-15T15:39:28+00:00",
-      "image": "https://i1.ytimg.com/vi/dx-kgUi4iVQ/hqdefault.jpg",
-      "source": "テレ朝NEWS",
-      "sid": "s4"
-    },
-    {
-      "id": "http://www.asahi.com/articles/ASVDH51JMVDHUHBI02GM.html?ref=rss",
-      "title": "EU、AIによる解雇禁止へ　働き手の｢脳データ｣集めた労務管理も",
-      "link": "http://www.asahi.com/articles/ASVDH51JMVDHUHBI02GM.html?ref=rss",
-      "pubDate": "2026-12-15T15:38:10+00:00",
-      "image": "",
-      "source": "朝日新聞",
-      "sid": "s2"
-    },
-    {
-      "id": "https://www.youtube.com/watch?v=TNvCrHH_Wk4",
-      "title": "選挙中にSNSで拡散“偽情報”などへの対策指針公表 「収益化」審査を厳格化も　来年3月に施行へ　総務省｜TBS NEWS DIG",
-      "link": "https://www.youtube.com/watch?v=TNvCrHH_Wk4",
-      "pubDate": "2026-12-15T15:27:19+00:00",
-      "image": "https://i1.ytimg.com/vi/TNvCrHH_Wk4/hqdefault.jpg",
-      "source": "TBS NEWS DIG",
-      "sid": "s5"
-    },
-    {
-      "id": "https://www.youtube.com/watch?v=jmbZ-2QuflE",
-      "title": "拉致被害者・薫さんの兄　蓮池透さん死去　残る被害者の救出活動にも尽力【報道ステーション】(2026年12月15日)",
-      "link": "https://www.youtube.com/watch?v=jmbZ-2QuflE",
-      "pubDate": "2026-12-15T15:26:13+00:00",
-      "image": "https://i3.ytimg.com/vi/jmbZ-2QuflE/hqdefault.jpg",
-      "source": "テレ朝NEWS",
-      "sid": "s4"
-    },
-    {
-      "id": "https://www.youtube.com/watch?v=fEyHwKosv8Q",
-      "title": "「最大の貢献は戦争を終わらせること」G20でロシア批判　日米首脳会談“模索”続く【報道ステーション】(2026年12月15日)",
-      "link": "https://www.youtube.com/watch?v=fEyHwKosv8Q",
-      "pubDate": "2026-12-15T15:24:45+00:00",
-      "image": "https://i3.ytimg.com/vi/fEyHwKosv8Q/hqdefault.jpg",
-      "source": "テレ朝NEWS",
-      "sid": "s4"
-    },
-    {
-      "id": "https://www.youtube.com/watch?v=xam4ddlw5Zo",
-      "title": "【G20サミット】高市首相“今年の締め”  日中首脳が握手…トランプ大統領は",
-      "link": "https://www.youtube.com/watch?v=xam4ddlw5Zo",
-      "pubDate": "2026-12-15T15:15:27+00:00",
-      "image": "https://i1.ytimg.com/vi/xam4ddlw5Zo/hqdefault.jpg",
-      "source": "日テレNEWS",
-      "sid": "s3"
-    },
-    {
-      "id": "https://www.youtube.com/watch?v=99Wg6hQaIzk",
-      "title": "秋篠宮ご夫妻がタイに到着　王太后の葬儀に出席へ(2026年12月15日)",
-      "link": "https://www.youtube.com/watch?v=99Wg6hQaIzk",
-      "pubDate": "2026-12-15T15:07:05+00:00",
-      "image": "https://i2.ytimg.com/vi/99Wg6hQaIzk/hqdefault.jpg",
-      "source": "テレ朝NEWS",
-      "sid": "s4"
-    },
-    {
-      "id": "https://www.youtube.com/watch?v=uTJHV_sNpDI",
-      "title": "立山町で入湯税調査特別委員会の初会合　町長の責任追及へ(2026年12月15日)",
-      "link": "https://www.youtube.com/watch?v=uTJHV_sNpDI",
-      "pubDate": "2026-12-15T15:05:15+00:00",
-      "image": "https://i2.ytimg.com/vi/uTJHV_sNpDI/hqdefault.jpg",
-      "source": "テレ朝NEWS",
-      "sid": "s4"
-    },
-    {
-      "id": "http://www.asahi.com/articles/ASVDH4TKFVDHUOHB001M.html?ref=rss",
-      "title": "児童に「踏み絵」、新潟の小学校でも　「理解深めるため演技させた」",
-      "link": "http://www.asahi.com/articles/ASVDH4TKFVDHUOHB001M.html?ref=rss",
-      "pubDate": "2026-12-15T15:05:00+00:00",
-      "image": "",
-      "source": "朝日新聞",
-      "sid": "s2"
-    },
-    {
-      "id": "https://www.youtube.com/watch?v=mQ6Knh1oUzk",
-      "title": "【G20サミット】“高市外交”の成果と課題は…",
-      "link": "https://www.youtube.com/watch?v=mQ6Knh1oUzk",
-      "pubDate": "2026-12-15T15:00:28+00:00",
-      "image": "https://i2.ytimg.com/vi/mQ6Knh1oUzk/hqdefault.jpg",
-      "source": "日テレNEWS",
-      "sid": "s3"
-    },
-    {
-      "id": "https://www.youtube.com/watch?v=kJuTZRn_nvc",
-      "title": "【“私的な訓練”自衛隊員死亡】陸上幕僚長が会見  小泉防衛相への詳細報告は事件報道後に",
-      "link": "https://www.youtube.com/watch?v=kJuTZRn_nvc",
-      "pubDate": "2026-12-15T14:50:36+00:00",
-      "image": "https://i4.ytimg.com/vi/kJuTZRn_nvc/hqdefault.jpg",
-      "source": "日テレNEWS",
-      "sid": "s3"
-    },
-    {
       "id": "https://news.web.nhk/newsweb/na/nd-20261215de92164",
       "title": "卵の小売価格が過去最高に 供給不足に年末需要重なる",
       "link": "https://news.web.nhk/newsweb/na/nd-20261215de92164",
@@ -756,78 +1656,6 @@
       "image": "",
       "source": "NHK ニュース",
       "sid": "s1"
-    },
-    {
-      "id": "https://www.youtube.com/watch?v=xibIpAhM6oM",
-      "title": "【G20サミット】高市首相は各国トップと“パワフル外交”　“異例”の会議公開…プーチン大統領はオンライン参加──国際ニュース（日テレNEWS LIVE）",
-      "link": "https://www.youtube.com/watch?v=xibIpAhM6oM",
-      "pubDate": "2026-12-15T14:33:25+00:00",
-      "image": "https://i1.ytimg.com/vi/xibIpAhM6oM/hqdefault.jpg",
-      "source": "日テレNEWS",
-      "sid": "s3"
-    },
-    {
-      "id": "https://www.youtube.com/watch?v=3aCKSCCCjuo",
-      "title": "【政治ライブ】G20サミット  “高市外交”の成果と課題は… / 高市首相“今年の締め”G20サミット　日中首脳が握手…トランプ大統領は ──政治ニュースまとめ （日テレNEWS LIVE）",
-      "link": "https://www.youtube.com/watch?v=3aCKSCCCjuo",
-      "pubDate": "2026-12-15T14:32:28+00:00",
-      "image": "https://i4.ytimg.com/vi/3aCKSCCCjuo/hqdefault.jpg",
-      "source": "日テレNEWS",
-      "sid": "s3"
-    },
-    {
-      "id": "https://www.youtube.com/watch?v=az4yjsEX-N0",
-      "title": "【アメリカライブ】G20サミット開催  米中“蜜月”  トランプ大統領の私邸「マル・ア・ラーゴ」で晩さん会も── 国際ニュース（日テレNEWS LIVE）",
-      "link": "https://www.youtube.com/watch?v=az4yjsEX-N0",
-      "pubDate": "2026-12-15T14:31:29+00:00",
-      "image": "https://i2.ytimg.com/vi/az4yjsEX-N0/hqdefault.jpg",
-      "source": "日テレNEWS",
-      "sid": "s3"
-    },
-    {
-      "id": "https://www.youtube.com/watch?v=fxKNaE-lJrI",
-      "title": "【埼玉･川口市】歩行者と自転車が巻き込まれたか  車2台からむ事故  4人重軽傷",
-      "link": "https://www.youtube.com/watch?v=fxKNaE-lJrI",
-      "pubDate": "2026-12-15T14:24:02+00:00",
-      "image": "https://i3.ytimg.com/vi/fxKNaE-lJrI/hqdefault.jpg",
-      "source": "日テレNEWS",
-      "sid": "s3"
-    },
-    {
-      "id": "https://mainichi.jp/articles/20261215/k00/00m/010/252000c",
-      "title": "安保3文書、原潜導入の検討を明記「速やかに結論」　原案判明",
-      "link": "https://mainichi.jp/articles/20261215/k00/00m/010/252000c",
-      "pubDate": "2026-12-15T14:12:51+00:00",
-      "image": "",
-      "source": "毎日新聞",
-      "sid": "s7"
-    },
-    {
-      "id": "https://mainichi.jp/articles/20261215/k00/00m/030/262000c",
-      "title": "「持論」展開のプーチン氏と「関税」自賛のトランプ氏　G20開幕",
-      "link": "https://mainichi.jp/articles/20261215/k00/00m/030/262000c",
-      "pubDate": "2026-12-15T14:01:03+00:00",
-      "image": "",
-      "source": "毎日新聞",
-      "sid": "s7"
-    },
-    {
-      "id": "https://mainichi.jp/articles/20261215/k00/00m/310/248000c",
-      "title": "パワハラ問題の横浜市、ハラスメント防止条例可決　市長も対象に",
-      "link": "https://mainichi.jp/articles/20261215/k00/00m/310/248000c",
-      "pubDate": "2026-12-15T13:41:57+00:00",
-      "image": "",
-      "source": "毎日新聞",
-      "sid": "s7"
-    },
-    {
-      "id": "https://mainichi.jp/articles/20261215/k00/00m/010/275000c",
-      "title": "福岡県議会・蔵内前議長、中尾前副議長らマッサージ代一部に公費",
-      "link": "https://mainichi.jp/articles/20261215/k00/00m/010/275000c",
-      "pubDate": "2026-12-15T13:37:13+00:00",
-      "image": "",
-      "source": "毎日新聞",
-      "sid": "s7"
     },
     {
       "id": "https://news.web.nhk/newsweb/na/nd-20261215de92148",
@@ -848,15 +1676,6 @@
       "sid": "s1"
     },
     {
-      "id": "https://mainichi.jp/articles/20261215/k00/00m/030/260000c",
-      "title": "EU、サハロフ賞をICCに授与　トランプ政権の制裁指定に反発",
-      "link": "https://mainichi.jp/articles/20261215/k00/00m/030/260000c",
-      "pubDate": "2026-12-15T13:14:01+00:00",
-      "image": "",
-      "source": "毎日新聞",
-      "sid": "s7"
-    },
-    {
       "id": "https://news.web.nhk/newsweb/na/nd-20261215de91819",
       "title": "非核三原則堅持など求める意見書 過去最多に 地方議会から動き",
       "link": "https://news.web.nhk/newsweb/na/nd-20261215de91819",
@@ -864,15 +1683,6 @@
       "image": "",
       "source": "NHK ニュース",
       "sid": "s1"
-    },
-    {
-      "id": "http://www.asahi.com/articles/ASVDH3R12VDHUTFK00MM.html?ref=rss",
-      "title": "陸自報告を鵜呑み、後手に回った小泉氏　私的「訓練」の実態解明は",
-      "link": "http://www.asahi.com/articles/ASVDH3R12VDHUTFK00MM.html?ref=rss",
-      "pubDate": "2026-12-15T13:00:00+00:00",
-      "image": "",
-      "source": "朝日新聞",
-      "sid": "s2"
     },
     {
       "id": "https://news.web.nhk/newsweb/na/nd-20261215de92144",
@@ -884,33 +1694,6 @@
       "sid": "s1"
     },
     {
-      "id": "http://www.asahi.com/articles/ASVDH3W6LVDHUTFL026M.html?ref=rss",
-      "title": "規制対象に新たにオンラインゲームも　子どものネット利用めぐり方針",
-      "link": "http://www.asahi.com/articles/ASVDH3W6LVDHUTFL026M.html?ref=rss",
-      "pubDate": "2026-12-15T12:30:00+00:00",
-      "image": "",
-      "source": "朝日新聞",
-      "sid": "s2"
-    },
-    {
-      "id": "https://mainichi.jp/articles/20261215/k00/00m/310/267000c",
-      "title": "愛知の「女子大御三家」・金城学院大、2028年度から共学化へ",
-      "link": "https://mainichi.jp/articles/20261215/k00/00m/310/267000c",
-      "pubDate": "2026-12-15T12:29:39+00:00",
-      "image": "",
-      "source": "毎日新聞",
-      "sid": "s7"
-    },
-    {
-      "id": "https://mainichi.jp/articles/20261215/k00/00m/010/261000c",
-      "title": "一部県幹部、不正把握も公表せず　福岡県議会の海外出張",
-      "link": "https://mainichi.jp/articles/20261215/k00/00m/010/261000c",
-      "pubDate": "2026-12-15T12:24:55+00:00",
-      "image": "",
-      "source": "毎日新聞",
-      "sid": "s7"
-    },
-    {
       "id": "https://news.web.nhk/newsweb/na/nd-20261215de92138",
       "title": "北陸新幹線延伸、政府が来年度予算案に着工調整費計上で調整",
       "link": "https://news.web.nhk/newsweb/na/nd-20261215de92138",
@@ -918,15 +1701,6 @@
       "image": "",
       "source": "NHK ニュース",
       "sid": "s1"
-    },
-    {
-      "id": "https://mainichi.jp/articles/20261215/k00/00m/010/255000c",
-      "title": "陸自暴行死、虚偽報告なら「大臣の首飛ぶ」小泉氏対応に疑問の声",
-      "link": "https://mainichi.jp/articles/20261215/k00/00m/010/255000c",
-      "pubDate": "2026-12-15T12:16:51+00:00",
-      "image": "",
-      "source": "毎日新聞",
-      "sid": "s7"
     },
     {
       "id": "https://www.youtube.com/shorts/6aSquHUbDSc",
@@ -938,60 +1712,6 @@
       "sid": "s10"
     },
     {
-      "id": "https://mainichi.jp/articles/20261215/k00/00m/020/257000c",
-      "title": "中小企業向け租特を縮小へ　3000億円規模の財源確保の見通し",
-      "link": "https://mainichi.jp/articles/20261215/k00/00m/020/257000c",
-      "pubDate": "2026-12-15T12:04:25+00:00",
-      "image": "",
-      "source": "毎日新聞",
-      "sid": "s7"
-    },
-    {
-      "id": "https://mainichi.jp/articles/20261215/k00/00m/010/254000c",
-      "title": "維新、非核三原則「堅持」の政府原案に反発　自維に溝広がる",
-      "link": "https://mainichi.jp/articles/20261215/k00/00m/010/254000c",
-      "pubDate": "2026-12-15T12:02:28+00:00",
-      "image": "",
-      "source": "毎日新聞",
-      "sid": "s7"
-    },
-    {
-      "id": "http://www.asahi.com/articles/ASVDH3PWNVDHUTFK005M.html?ref=rss",
-      "title": "原潜の導入「検討の上、速やかに結論」　安保3文書、原案を与党提示",
-      "link": "http://www.asahi.com/articles/ASVDH3PWNVDHUTFK005M.html?ref=rss",
-      "pubDate": "2026-12-15T12:00:00+00:00",
-      "image": "",
-      "source": "朝日新聞",
-      "sid": "s2"
-    },
-    {
-      "id": "https://mainichi.jp/articles/20261215/k00/00m/020/242000c",
-      "title": "裁量労働制の適用除外要件化、専門型にも導入　厚労省が提起",
-      "link": "https://mainichi.jp/articles/20261215/k00/00m/020/242000c",
-      "pubDate": "2026-12-15T11:59:50+00:00",
-      "image": "",
-      "source": "毎日新聞",
-      "sid": "s7"
-    },
-    {
-      "id": "https://mainichi.jp/articles/20261215/k00/00m/040/246000c",
-      "title": "北新地クリニック放火5年　遺族「給付金の算定方法、見直しを」",
-      "link": "https://mainichi.jp/articles/20261215/k00/00m/040/246000c",
-      "pubDate": "2026-12-15T11:58:43+00:00",
-      "image": "",
-      "source": "毎日新聞",
-      "sid": "s7"
-    },
-    {
-      "id": "https://www.youtube.com/watch?v=GJtOp7EHfSA",
-      "title": "中国でマグニチュード5.8地震　死者62人に　148人負傷　雪が救助阻む　高市総理が習主席と握手、お見舞い伝える（2026年12月15日）",
-      "link": "https://www.youtube.com/watch?v=GJtOp7EHfSA",
-      "pubDate": "2026-12-15T11:54:04+00:00",
-      "image": "https://i4.ytimg.com/vi/GJtOp7EHfSA/hqdefault.jpg",
-      "source": "FNNプライムオンライン",
-      "sid": "s6"
-    },
-    {
       "id": "http://www.asahi.com/articles/ASVDH3PSTVDHOXIE01BM.html?ref=rss",
       "title": "「最高の旅に」リーグ連覇の阪神がハワイへ　米移籍の佐藤輝明も参加",
       "link": "http://www.asahi.com/articles/ASVDH3PSTVDHOXIE01BM.html?ref=rss",
@@ -999,42 +1719,6 @@
       "image": "",
       "source": "朝日新聞",
       "sid": "s2"
-    },
-    {
-      "id": "http://www.asahi.com/articles/ASVDH3PP1VDHUHBI027M.html?ref=rss",
-      "title": "米制裁下のICCがサハロフ賞を受賞　副所長「希望のメッセージ」",
-      "link": "http://www.asahi.com/articles/ASVDH3PP1VDHUHBI027M.html?ref=rss",
-      "pubDate": "2026-12-15T11:40:45+00:00",
-      "image": "",
-      "source": "朝日新聞",
-      "sid": "s2"
-    },
-    {
-      "id": "https://mainichi.jp/articles/20261215/k00/00m/200/238000c",
-      "title": "井山裕太碁聖が2冠復帰　一力遼天元は無冠に　囲碁天元戦",
-      "link": "https://mainichi.jp/articles/20261215/k00/00m/200/238000c",
-      "pubDate": "2026-12-15T11:33:08+00:00",
-      "image": "",
-      "source": "毎日新聞",
-      "sid": "s7"
-    },
-    {
-      "id": "http://www.asahi.com/articles/ASVD931LPVD9ULOB015M.html?ref=rss",
-      "title": "車いすに小型カメラか　職場でスカート内を盗撮容疑で男を書類送検",
-      "link": "http://www.asahi.com/articles/ASVD931LPVD9ULOB015M.html?ref=rss",
-      "pubDate": "2026-12-15T11:30:00+00:00",
-      "image": "",
-      "source": "朝日新聞",
-      "sid": "s2"
-    },
-    {
-      "id": "https://mainichi.jp/articles/20261215/k00/00m/310/245000c",
-      "title": "成田空港の土地強制収用は「公約違反の暴挙」　住民らが申し入れ",
-      "link": "https://mainichi.jp/articles/20261215/k00/00m/310/245000c",
-      "pubDate": "2026-12-15T11:24:35+00:00",
-      "image": "",
-      "source": "毎日新聞",
-      "sid": "s7"
     },
     {
       "id": "https://news.web.nhk/newsweb/na/nd-20261215de92087",
@@ -1053,15 +1737,6 @@
       "image": "",
       "source": "NHK ニュース",
       "sid": "s1"
-    },
-    {
-      "id": "http://www.asahi.com/articles/ASVDH3HKVVDHUTFK00JM.html?ref=rss",
-      "title": "定数削減より献金規制法案を先に審議へ　野党「並行はあり得ない」",
-      "link": "http://www.asahi.com/articles/ASVDH3HKVVDHUTFK00JM.html?ref=rss",
-      "pubDate": "2026-12-15T11:10:00+00:00",
-      "image": "",
-      "source": "朝日新聞",
-      "sid": "s2"
     },
     {
       "id": "https://news.web.nhk/newsweb/na/nd-20261215de91678",
@@ -1091,15 +1766,6 @@
       "sid": "s1"
     },
     {
-      "id": "https://www.youtube.com/shorts/oZw0gqSWVu8",
-      "title": "14代目新スカイラインを発表　社長が語る「変革の象徴」",
-      "link": "https://www.youtube.com/shorts/oZw0gqSWVu8",
-      "pubDate": "2026-12-15T11:00:17+00:00",
-      "image": "https://i4.ytimg.com/vi/oZw0gqSWVu8/hqdefault.jpg",
-      "source": "FNNプライムオンライン",
-      "sid": "s6"
-    },
-    {
       "id": "https://news.web.nhk/newsweb/na/nd-20261203de85590",
       "title": "【随時更新】不正アクセス 情報漏えい 公表した企業や団体一覧",
       "link": "https://news.web.nhk/newsweb/na/nd-20261203de85590",
@@ -1107,24 +1773,6 @@
       "image": "",
       "source": "NHK ニュース",
       "sid": "s1"
-    },
-    {
-      "id": "https://www.youtube.com/watch?v=28YeF2gypN4",
-      "title": "自転車の女子高校生にクマが2度突進　逃げ込んだ店がシャッター下ろし間一髪　うろつくクマを追い払ったのはイヌ　インド（2026年12月15日）",
-      "link": "https://www.youtube.com/watch?v=28YeF2gypN4",
-      "pubDate": "2026-12-15T10:51:24+00:00",
-      "image": "https://i3.ytimg.com/vi/28YeF2gypN4/hqdefault.jpg",
-      "source": "FNNプライムオンライン",
-      "sid": "s6"
-    },
-    {
-      "id": "http://www.asahi.com/articles/ASVDH0SXPVDHPIHB013M.html?ref=rss",
-      "title": "海外同性婚「国内も有効」判断に即時抗告　尼崎市長「法務省の意向」",
-      "link": "http://www.asahi.com/articles/ASVDH0SXPVDHPIHB013M.html?ref=rss",
-      "pubDate": "2026-12-15T10:51:05+00:00",
-      "image": "",
-      "source": "朝日新聞",
-      "sid": "s2"
     },
     {
       "id": "https://news.web.nhk/newsweb/na/nd-20261215de92094",
@@ -1136,15 +1784,6 @@
       "sid": "s1"
     },
     {
-      "id": "https://www.youtube.com/watch?v=9Jeb9pe2ah0",
-      "title": "「逆走している！」21歳女が時速160kmで暴走　パトカーが体当たりし車止まるも徒歩で逃走図る　アメリカ（2026年12月15日）",
-      "link": "https://www.youtube.com/watch?v=9Jeb9pe2ah0",
-      "pubDate": "2026-12-15T10:47:18+00:00",
-      "image": "https://i2.ytimg.com/vi/9Jeb9pe2ah0/hqdefault.jpg",
-      "source": "FNNプライムオンライン",
-      "sid": "s6"
-    },
-    {
       "id": "https://news.web.nhk/newsweb/na/nd-20261215de92084",
       "title": "半導体など世界市場見通し AI普及で2030年はことしの1.6倍に",
       "link": "https://news.web.nhk/newsweb/na/nd-20261215de92084",
@@ -1152,15 +1791,6 @@
       "image": "",
       "source": "NHK ニュース",
       "sid": "s1"
-    },
-    {
-      "id": "https://www.youtube.com/watch?v=igc2dnCHSuQ",
-      "title": "“シャーベット状”の道路で多重事故　トラックはみ出し男女4人搬送　北海道・旭川市（2026年12月15日）",
-      "link": "https://www.youtube.com/watch?v=igc2dnCHSuQ",
-      "pubDate": "2026-12-15T10:45:41+00:00",
-      "image": "https://i2.ytimg.com/vi/igc2dnCHSuQ/hqdefault.jpg",
-      "source": "FNNプライムオンライン",
-      "sid": "s6"
     },
     {
       "id": "https://news.web.nhk/newsweb/na/nd-20261214de91275",
@@ -1172,15 +1802,6 @@
       "sid": "s1"
     },
     {
-      "id": "https://www.youtube.com/watch?v=hhU_bP-2mfE",
-      "title": "「生きている！」トレーラー横転　運転手が閉じ込められ決死の救出劇　アメリカ・フロリダ州（2026年12月15日）",
-      "link": "https://www.youtube.com/watch?v=hhU_bP-2mfE",
-      "pubDate": "2026-12-15T10:42:14+00:00",
-      "image": "https://i1.ytimg.com/vi/hhU_bP-2mfE/hqdefault.jpg",
-      "source": "FNNプライムオンライン",
-      "sid": "s6"
-    },
-    {
       "id": "https://news.web.nhk/newsweb/na/nd-20261215de92081",
       "title": "いよぎんホールディングスと愛媛銀行 経営統合で最終合意",
       "link": "https://news.web.nhk/newsweb/na/nd-20261215de92081",
@@ -1188,15 +1809,6 @@
       "image": "",
       "source": "NHK ニュース",
       "sid": "s1"
-    },
-    {
-      "id": "https://www.youtube.com/watch?v=PUfHom383jw",
-      "title": "【朝ニュースライブ】最新ニュースと生活情報（12月16日） ──THE LATEST NEWS SUMMARY（日テレNEWS LIVE）",
-      "link": "https://www.youtube.com/watch?v=PUfHom383jw",
-      "pubDate": "2026-12-15T10:37:54+00:00",
-      "image": "https://i1.ytimg.com/vi/PUfHom383jw/hqdefault.jpg",
-      "source": "日テレNEWS",
-      "sid": "s3"
     },
     {
       "id": "https://news.web.nhk/newsweb/na/nd-20261215de91797",
@@ -1244,60 +1856,6 @@
       "sid": "s1"
     },
     {
-      "id": "http://www.asahi.com/articles/ASVDH3F5DVDHUTIL02ZM.html?ref=rss",
-      "title": "報道出るまで大臣に詳細報告せず　私的「訓練」事件、陸幕長が説明",
-      "link": "http://www.asahi.com/articles/ASVDH3F5DVDHUTIL02ZM.html?ref=rss",
-      "pubDate": "2026-12-15T10:30:43+00:00",
-      "image": "",
-      "source": "朝日新聞",
-      "sid": "s2"
-    },
-    {
-      "id": "https://www.youtube.com/watch?v=G_3f7fGRPcg",
-      "title": "「チョコモナカジャンボ」や「ハイチュウ」など値上げ　森永製菓、来年2月から75品目（2026年12月15日）",
-      "link": "https://www.youtube.com/watch?v=G_3f7fGRPcg",
-      "pubDate": "2026-12-15T10:30:37+00:00",
-      "image": "https://i4.ytimg.com/vi/G_3f7fGRPcg/hqdefault.jpg",
-      "source": "FNNプライムオンライン",
-      "sid": "s6"
-    },
-    {
-      "id": "https://www.youtube.com/shorts/_9O3Fv4bV5g",
-      "title": "坂道で転倒相次ぎ「つるつるパニック」 中国",
-      "link": "https://www.youtube.com/shorts/_9O3Fv4bV5g",
-      "pubDate": "2026-12-15T10:30:32+00:00",
-      "image": "https://i4.ytimg.com/vi/_9O3Fv4bV5g/hqdefault.jpg",
-      "source": "FNNプライムオンライン",
-      "sid": "s6"
-    },
-    {
-      "id": "http://www.asahi.com/articles/ASVDH2T17VDHUNHB014M.html?ref=rss",
-      "title": "おしゃれを諦めないで　美容講師がヘルメットと相性の良い髪形を伝授",
-      "link": "http://www.asahi.com/articles/ASVDH2T17VDHUNHB014M.html?ref=rss",
-      "pubDate": "2026-12-15T10:30:00+00:00",
-      "image": "",
-      "source": "朝日新聞",
-      "sid": "s2"
-    },
-    {
-      "id": "http://www.asahi.com/articles/ASVDH34HZVDHOXIE031M.html?ref=rss",
-      "title": "元配送ドライバーの男を強盗殺人罪で起訴　広島の独居女性殺害事件",
-      "link": "http://www.asahi.com/articles/ASVDH34HZVDHOXIE031M.html?ref=rss",
-      "pubDate": "2026-12-15T10:30:00+00:00",
-      "image": "",
-      "source": "朝日新聞",
-      "sid": "s2"
-    },
-    {
-      "id": "https://www.youtube.com/watch?v=1KiwbJBK_jU",
-      "title": "「私的訓練」小泉大臣が知ったのは2カ月半後の報道「隠蔽とは全く違う」　20代陸上自衛隊員死亡　防衛省・自衛隊の全員調査へ（2026年12月15日）",
-      "link": "https://www.youtube.com/watch?v=1KiwbJBK_jU",
-      "pubDate": "2026-12-15T10:28:04+00:00",
-      "image": "https://i2.ytimg.com/vi/1KiwbJBK_jU/hqdefault.jpg",
-      "source": "FNNプライムオンライン",
-      "sid": "s6"
-    },
-    {
       "id": "https://news.web.nhk/newsweb/na/nd-20261215de92077",
       "title": "ルネサス シャープの亀山第2工場を850億円で取得",
       "link": "https://news.web.nhk/newsweb/na/nd-20261215de92077",
@@ -1307,15 +1865,6 @@
       "sid": "s1"
     },
     {
-      "id": "https://www.youtube.com/watch?v=3Ovo1tyha5w",
-      "title": "「少林寺じゃ」中学生の少年2人逮捕　交番侵入し肉など投げつけた疑い　都内で初の検挙　東京・葛飾区（2026年12月15日）",
-      "link": "https://www.youtube.com/watch?v=3Ovo1tyha5w",
-      "pubDate": "2026-12-15T10:25:27+00:00",
-      "image": "https://i4.ytimg.com/vi/3Ovo1tyha5w/hqdefault.jpg",
-      "source": "FNNプライムオンライン",
-      "sid": "s6"
-    },
-    {
       "id": "https://news.web.nhk/newsweb/na/nd-20261215de92078",
       "title": "コーセー オンラインカウンセリング利用者の個人情報漏えい",
       "link": "https://news.web.nhk/newsweb/na/nd-20261215de92078",
@@ -1323,15 +1872,6 @@
       "image": "",
       "source": "NHK ニュース",
       "sid": "s1"
-    },
-    {
-      "id": "https://www.youtube.com/watch?v=I7gyAODOqSs",
-      "title": "「私的訓練」めぐり陸自トップ「独自調査差し控えた」警察捜査への影響を考慮　9月末に把握も小泉防衛大臣への報告は今月の報道後（2026年12月15日）",
-      "link": "https://www.youtube.com/watch?v=I7gyAODOqSs",
-      "pubDate": "2026-12-15T10:20:11+00:00",
-      "image": "https://i2.ytimg.com/vi/I7gyAODOqSs/hqdefault.jpg",
-      "source": "FNNプライムオンライン",
-      "sid": "s6"
     },
     {
       "id": "https://news.web.nhk/newsweb/na/nd-20261215de92073",
@@ -1361,15 +1901,6 @@
       "sid": "s1"
     },
     {
-      "id": "https://www.youtube.com/watch?v=8Qou4qcFb4o",
-      "title": "都心は1月並みの寒さ　世田谷ボロ市で値下げの代官餅に長蛇の列　北海道は－25℃も　各地で異例の天気続く（2026年12月15日）",
-      "link": "https://www.youtube.com/watch?v=8Qou4qcFb4o",
-      "pubDate": "2026-12-15T10:10:26+00:00",
-      "image": "https://i1.ytimg.com/vi/8Qou4qcFb4o/hqdefault.jpg",
-      "source": "FNNプライムオンライン",
-      "sid": "s6"
-    },
-    {
       "id": "https://news.web.nhk/newsweb/na/nd-20261215de92070",
       "title": "自民党の総裁選挙 党員投票年齢を18歳以上への引き下げ検討",
       "link": "https://news.web.nhk/newsweb/na/nd-20261215de92070",
@@ -1397,15 +1928,6 @@
       "sid": "s1"
     },
     {
-      "id": "https://www.youtube.com/watch?v=6bK7yO_WRs4",
-      "title": "荒井陸幕長「捜査への影響考慮し独自調査差し控えた」　小泉大臣へは「通常の指揮系統にしたがって報告」　陸自隊員「私的訓練」死亡（2026年12月15日）",
-      "link": "https://www.youtube.com/watch?v=6bK7yO_WRs4",
-      "pubDate": "2026-12-15T10:05:37+00:00",
-      "image": "https://i3.ytimg.com/vi/6bK7yO_WRs4/hqdefault.jpg",
-      "source": "FNNプライムオンライン",
-      "sid": "s6"
-    },
-    {
       "id": "https://news.web.nhk/newsweb/na/nd-20261215de92064",
       "title": "陸自隊員“私的訓練”死亡事件 警察は病院の検視依頼で把握か",
       "link": "https://news.web.nhk/newsweb/na/nd-20261215de92064",
@@ -1422,33 +1944,6 @@
       "image": "",
       "source": "NHK ニュース",
       "sid": "s1"
-    },
-    {
-      "id": "https://www.youtube.com/watch?v=igibuaEFcTs",
-      "title": "強盗事件から13年　指名手配・宮内雄大容疑者（51）の肉声を初公開　メガネや帽子着用の画像も公開　再来年に時効迫る（2026年12月15日）",
-      "link": "https://www.youtube.com/watch?v=igibuaEFcTs",
-      "pubDate": "2026-12-15T10:00:30+00:00",
-      "image": "https://i2.ytimg.com/vi/igibuaEFcTs/hqdefault.jpg",
-      "source": "FNNプライムオンライン",
-      "sid": "s6"
-    },
-    {
-      "id": "http://www.asahi.com/articles/ASVDH33KVVDHULFA00KM.html?ref=rss",
-      "title": "選挙の偽情報対策　SNS事業者向けの指針案に「表現の自由」配慮も",
-      "link": "http://www.asahi.com/articles/ASVDH33KVVDHULFA00KM.html?ref=rss",
-      "pubDate": "2026-12-15T10:00:00+00:00",
-      "image": "",
-      "source": "朝日新聞",
-      "sid": "s2"
-    },
-    {
-      "id": "http://www.asahi.com/articles/ASVDG0QR4VDGUHBI00JM.html?ref=rss",
-      "title": "トランプ氏のゴルフリゾートでG20　晩餐会は私邸　公私混同と批判",
-      "link": "http://www.asahi.com/articles/ASVDG0QR4VDGUHBI00JM.html?ref=rss",
-      "pubDate": "2026-12-15T09:59:46+00:00",
-      "image": "",
-      "source": "朝日新聞",
-      "sid": "s2"
     },
     {
       "id": "https://news.web.nhk/newsweb/na/nd-20261215de92032",
@@ -1613,15 +2108,6 @@
       "sid": "s1"
     },
     {
-      "id": "http://www.asahi.com/articles/ASVDH20LJVDHULOB005M.html?ref=rss",
-      "title": "市長も対象のパワハラ防止条例、横浜市議会で可決　前市長の問題受け",
-      "link": "http://www.asahi.com/articles/ASVDH20LJVDHULOB005M.html?ref=rss",
-      "pubDate": "2026-12-15T08:45:00+00:00",
-      "image": "",
-      "source": "朝日新聞",
-      "sid": "s2"
-    },
-    {
       "id": "https://news.web.nhk/newsweb/na/nd-20261215de91884",
       "title": "Xへの投稿で侮辱罪に問われた投資家に無罪判決 東京地裁",
       "link": "https://news.web.nhk/newsweb/na/nd-20261215de91884",
@@ -1704,7 +2190,7 @@
     },
     {
       "id": "https://news.web.nhk/newsweb/na/nd-20261111de74043",
-      "title": "【随時更新】ロシア ウクライナに軍事侵攻（12月15日の動き）",
+      "title": "【詳細】ロシア ウクライナに軍事侵攻（12月15日の動き）",
       "link": "https://news.web.nhk/newsweb/na/nd-20261111de74043",
       "pubDate": "2026-12-15T07:05:00+00:00",
       "image": "",
@@ -1782,15 +2268,6 @@
       "image": "",
       "source": "NHK ニュース",
       "sid": "s1"
-    },
-    {
-      "id": "https://www.youtube.com/watch?v=O37da-TrsGs",
-      "title": "【ニュースライブ】朝のニュース（Japan News Digest Live）最新情報など（12月16日）｜TBS NEWS DIG",
-      "link": "https://www.youtube.com/watch?v=O37da-TrsGs",
-      "pubDate": "2026-12-15T06:11:53+00:00",
-      "image": "https://i4.ytimg.com/vi/O37da-TrsGs/hqdefault.jpg",
-      "source": "TBS NEWS DIG",
-      "sid": "s5"
     },
     {
       "id": "https://news.web.nhk/newsweb/na/nd-20261215de91802",
@@ -1901,11 +2378,11 @@
       "sid": "s1"
     },
     {
-      "id": "https://www.youtube.com/watch?v=0yTElvbe8go",
-      "title": "【イッキ見】最新ニュース 12月16日朝〈FNNプライムオンライン〉",
-      "link": "https://www.youtube.com/watch?v=0yTElvbe8go",
-      "pubDate": "2026-12-15T03:29:37+00:00",
-      "image": "https://i1.ytimg.com/vi/0yTElvbe8go/hqdefault.jpg",
+      "id": "https://www.youtube.com/watch?v=NwsbbByofSs",
+      "title": "【イッキ見】最新ニュース 12月16日夜〈FNNプライムオンライン〉",
+      "link": "https://www.youtube.com/watch?v=NwsbbByofSs",
+      "pubDate": "2026-12-15T03:35:25+00:00",
+      "image": "https://i3.ytimg.com/vi/NwsbbByofSs/hqdefault.jpg",
       "source": "FNNプライムオンライン",
       "sid": "s6"
     },
@@ -2504,15 +2981,6 @@
       "sid": "s1"
     },
     {
-      "id": "https://www.youtube.com/shorts/zPAZphpdvEM",
-      "title": "【日産 新型「スカイライン」公開】丸型4灯テールランプなど歴代デザイン継承 #shorts",
-      "link": "https://www.youtube.com/shorts/zPAZphpdvEM",
-      "pubDate": "2026-12-14T10:30:03+00:00",
-      "image": "https://i3.ytimg.com/vi/zPAZphpdvEM/hqdefault.jpg",
-      "source": "日本経済新聞",
-      "sid": "s10"
-    },
-    {
       "id": "https://news.web.nhk/newsweb/na/nd-20261214de91474",
       "title": "スノーボードW杯スロープスタイル第1戦で村瀬心椛が優勝",
       "link": "https://news.web.nhk/newsweb/na/nd-20261214de91474",
@@ -2583,24 +3051,6 @@
       "image": "",
       "source": "NHK ニュース",
       "sid": "s1"
-    },
-    {
-      "id": "https://www.youtube.com/shorts/xclDUeoQz8Q",
-      "title": "【ファーウェイOS「鴻蒙」1億台】Googleの「Android」ベースから切り替えて2年がたちます。#ファーウェイ #ニュース #shorts",
-      "link": "https://www.youtube.com/shorts/xclDUeoQz8Q",
-      "pubDate": "2026-12-14T09:15:52+00:00",
-      "image": "https://i1.ytimg.com/vi/xclDUeoQz8Q/hqdefault.jpg",
-      "source": "日本経済新聞",
-      "sid": "s10"
-    },
-    {
-      "id": "https://www.youtube.com/shorts/BtTKM1vh6Ek",
-      "title": "【スパイ罪で服役、アステラス社員が帰国】日本政府は中国当局に男性の早期解放を求めてきましたが、刑期満了での出所となりました。#アステラス製薬 #中国 #ニュース #shorts",
-      "link": "https://www.youtube.com/shorts/BtTKM1vh6Ek",
-      "pubDate": "2026-12-14T09:15:51+00:00",
-      "image": "https://i3.ytimg.com/vi/BtTKM1vh6Ek/hqdefault.jpg",
-      "source": "日本経済新聞",
-      "sid": "s10"
     },
     {
       "id": "https://news.web.nhk/newsweb/na/nd-20261214de91380",
@@ -2675,15 +3125,6 @@
       "sid": "s1"
     },
     {
-      "id": "https://www.youtube.com/shorts/DKB2A6w1A_4",
-      "title": "【広域強盗グループ幹部に死刑判決】「トクリュウ」事件 #Shorts",
-      "link": "https://www.youtube.com/shorts/DKB2A6w1A_4",
-      "pubDate": "2026-12-14T07:46:33+00:00",
-      "image": "https://i1.ytimg.com/vi/DKB2A6w1A_4/hqdefault.jpg",
-      "source": "日本経済新聞",
-      "sid": "s10"
-    },
-    {
       "id": "https://news.web.nhk/newsweb/na/nd-20261214de91315",
       "title": "介護2割負担拡大の場合は配慮措置 増加額月7000円上限の方針",
       "link": "https://news.web.nhk/newsweb/na/nd-20261214de91315",
@@ -2747,15 +3188,6 @@
       "sid": "s1"
     },
     {
-      "id": "https://www.youtube.com/shorts/u201h2huFuY",
-      "title": "【消費税減税法が成立】消費税減税の関連法が14日、参院本会議で可決、成立しました。立憲民主、国民民主、公明、参政各党などは反対しました。 #Shorts",
-      "link": "https://www.youtube.com/shorts/u201h2huFuY",
-      "pubDate": "2026-12-14T06:45:45+00:00",
-      "image": "https://i2.ytimg.com/vi/u201h2huFuY/hqdefault.jpg",
-      "source": "日本経済新聞",
-      "sid": "s10"
-    },
-    {
       "id": "https://news.web.nhk/newsweb/na/nd-20261214de91261",
       "title": "中国 習主席 EU・ドイツと相次ぎ首脳会談 貿易摩擦強まる中",
       "link": "https://news.web.nhk/newsweb/na/nd-20261214de91261",
@@ -2810,15 +3242,6 @@
       "sid": "s1"
     },
     {
-      "id": "http://www.asahi.com/articles/ASVDG12KJVDGUTQP009M.html?ref=rss",
-      "title": "巨人・松井監督がドラフト1位指名の織田と初面談　笑顔に「希望」も",
-      "link": "http://www.asahi.com/articles/ASVDG12KJVDGUTQP009M.html?ref=rss",
-      "pubDate": "2026-12-14T03:45:00+00:00",
-      "image": "",
-      "source": "朝日新聞",
-      "sid": "s2"
-    },
-    {
       "id": "https://news.web.nhk/newsweb/na/nd-20261214de91045",
       "title": "熊本 九州道下り宮原SA付近で車6台の事故 4人搬送",
       "link": "https://news.web.nhk/newsweb/na/nd-20261214de91045",
@@ -2853,15 +3276,6 @@
       "image": "",
       "source": "NHK ニュース",
       "sid": "s1"
-    },
-    {
-      "id": "https://www.youtube.com/shorts/K8BnbROMu6Q",
-      "title": "【ANAが一部サービス停止　国内貨物の受け付けも】 #Shorts",
-      "link": "https://www.youtube.com/shorts/K8BnbROMu6Q",
-      "pubDate": "2026-12-14T02:02:35+00:00",
-      "image": "https://i4.ytimg.com/vi/K8BnbROMu6Q/hqdefault.jpg",
-      "source": "日本経済新聞",
-      "sid": "s10"
     },
     {
       "id": "https://news.web.nhk/newsweb/na/nd-20261214de91041",
@@ -2961,6 +3375,15 @@
       "image": "",
       "source": "NHK ニュース",
       "sid": "s1"
+    },
+    {
+      "id": "https://www.youtube.com/watch?v=TUbL-RFxmS8",
+      "title": "【ライブ】12/16 夜ニュースまとめ 最新情報を厳選してお届け ANN/テレ朝【LIVE】",
+      "link": "https://www.youtube.com/watch?v=TUbL-RFxmS8",
+      "pubDate": "2026-12-13T21:00:07+00:00",
+      "image": "https://i1.ytimg.com/vi/TUbL-RFxmS8/hqdefault.jpg",
+      "source": "テレ朝NEWS",
+      "sid": "s4"
     },
     {
       "id": "https://news.web.nhk/newsweb/na/nd-20261214de91012",
@@ -3168,15 +3591,6 @@
       "image": "",
       "source": "NHK ニュース",
       "sid": "s1"
-    },
-    {
-      "id": "https://www.youtube.com/watch?v=tzBnJgFYL7w",
-      "title": "【ライブ】12/16 朝ニュースまとめ 最新情報を厳選してお届け ANN/テレ朝【LIVE】",
-      "link": "https://www.youtube.com/watch?v=tzBnJgFYL7w",
-      "pubDate": "2026-12-13T08:00:07+00:00",
-      "image": "https://i1.ytimg.com/vi/tzBnJgFYL7w/hqdefault.jpg",
-      "source": "テレ朝NEWS",
-      "sid": "s4"
     },
     {
       "id": "https://news.web.nhk/newsweb/na/nd-20261213de90835",
@@ -4667,7 +5081,7 @@
       "id": "https://news.web.nhk/newsweb/na/nd-20261210de89811",
       "title": "プーチン大統領 管理下の外国企業は“ウクライナ軍を支援”",
       "link": "https://news.web.nhk/newsweb/na/nd-20261210de89811",
-      "pubDate": "2026-12-10T13:27:04+00:00",
+      "pubDate": "2026-12-10T13:27:00+00:00",
       "image": "",
       "source": "NHK ニュース",
       "sid": "s1"
